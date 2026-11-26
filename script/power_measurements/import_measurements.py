@@ -32,9 +32,12 @@ map (``microscope_map.json`` next to this script). Data is stored in the wiki un
 what's between the markers; hand-written content and front matter are untouched).
 
 Pillow is the only third-party dependency (``pip install pillow``), used for the
-JPEG-to-PNG conversion. The script is idempotent: a run already present under
-``assets/power/`` is skipped, and each page's power block is always regenerated
-from the full contents of that microscope's ``assets/power`` folder.
+JPEG-to-PNG conversion. The script is idempotent. Files are imported one at a
+time, and a file already present under ``assets/power/`` is skipped. A file that
+can't be moved (e.g. it can't be deleted from the source share) is copied
+instead and left in the source, and later runs skip it. Each page's power block
+is always regenerated from the full contents of that microscope's
+``assets/power`` folder.
 """
 
 from __future__ import annotations
@@ -96,18 +99,56 @@ def convert_to_png(src: Path, dest_dir: Path) -> Path:
     return dest
 
 
+def remove_source(src: Path) -> bool:
+    """Delete a source file that has been imported. Returns False, with a
+    warning, if it can't be deleted (e.g. the share is read-only or the file
+    is locked). The file is then left in place, and later runs skip it because
+    its counterpart already exists in the wiki."""
+    try:
+        src.unlink()
+        return True
+    except OSError as exc:
+        print(f"  ! could not remove source {src.name} ({exc}); "
+              "left in place", file=sys.stderr)
+        return False
+
+
+def transfer_file(src: Path, dest: Path) -> str:
+    """Move ``src`` to ``dest``, or copy it if the move fails.
+
+    Moving across drives (e.g. W: -> C:) makes ``shutil.move`` copy and then
+    delete the source. If the delete fails, the copy may already be in place.
+    In that case, make sure ``dest`` is a complete copy and keep the source.
+    Returns "moved" or "copied".
+    """
+    try:
+        shutil.move(str(src), str(dest))
+        return "moved"
+    except OSError as exc:
+        if not dest.exists() or dest.stat().st_size != src.stat().st_size:
+            shutil.copy2(str(src), str(dest))
+        print(f"  ! could not move {src.name} ({exc}); copied instead, "
+              "source left in place", file=sys.stderr)
+        return "copied"
+
+
+def image_target(src: Path, dest_dir: Path) -> Path:
+    """Where a source plot ends up in the wiki: always a .png of the same stem."""
+    return dest_dir / (src.stem + ".png")
+
+
 def import_image(src: Path, dest_dir: Path) -> tuple[Path, str]:
     """Place one plot into ``dest_dir`` as a PNG. Returns (path, what-happened).
 
-    A PNG that is already palettised is moved through untouched; anything else
-    (a JPEG, or a 24-bit PNG from a not-yet-updated .bsh) is converted.
+    A PNG that is already palettised is moved (or copied) through untouched;
+    anything else (a JPEG, or a 24-bit PNG from a not-yet-updated .bsh) is
+    converted, and the source is deleted if possible.
     """
     if src.suffix.lower() == ".png" and not needs_palettising(src):
         dest = dest_dir / src.name
-        shutil.move(str(src), str(dest))
-        return dest, "moved"
+        return dest, transfer_file(src, dest)
     dest = convert_to_png(src, dest_dir)
-    src.unlink()
+    remove_source(src)
     return dest, "converted"
 
 
@@ -274,22 +315,38 @@ def discover_wiki_runs(wiki: Path, wiki_basename: str) -> list[Measurement]:
 # ---------------------------------------------------------------------------
 
 def import_measurement(meas: Measurement, wiki: Path, wiki_basename: str,
-                       dry_run: bool) -> Path | None:
+                       dry_run: bool) -> tuple[Path, int] | None:
     """Import a run into assets/power/<wiki_basename>/<key>/. The CSV is moved
-    as-is; each plot is stored as a PNG (see ``import_image``). Return the
-    destination, or None if it already existed (skipped)."""
+    as-is; each plot is stored as a PNG (see ``import_image``).
+
+    Works one file at a time: a file whose counterpart is already in the run
+    folder is skipped. A run whose source files could not be deleted is
+    therefore not processed again, and an interrupted import is completed on
+    the next run. Returns (destination, number of files placed), or None if
+    every file was already there.
+    """
     dest = wiki / "assets" / "power" / wiki_basename / meas.key
-    if dest.exists():
+    todo: list[tuple[Path, Path]] = []
+    csv_target = dest / meas.csv.name
+    if not csv_target.exists():
+        todo.append((meas.csv, csv_target))
+    for img in meas.images:
+        target = image_target(img, dest)
+        if not target.exists():
+            todo.append((img, target))
+    if not todo:
         return None  # already imported
     if dry_run:
-        return dest
+        return dest, len(todo)
     dest.mkdir(parents=True, exist_ok=True)
-    shutil.move(str(meas.csv), str(dest / meas.csv.name))
-    for img in meas.images:
-        import_image(img, dest)
+    for src, target in todo:
+        if src == meas.csv:
+            transfer_file(src, target)
+        else:
+            import_image(src, dest)
     for img in meas.superseded:
-        img.unlink()  # a duplicate of a plot already imported in better form
-    return dest
+        remove_source(img)  # a duplicate of a plot already imported in better form
+    return dest, len(todo)
 
 
 def backfill_pngs(wiki: Path, dry_run: bool) -> int:
@@ -598,14 +655,17 @@ def main(argv: list[str] | None = None) -> int:
                   f"page not found at {page}", file=sys.stderr)
             continue
 
-        dest = import_measurement(meas, wiki, wiki_basename, args.dry_run)
-        if dest is None:
+        result = import_measurement(meas, wiki, wiki_basename, args.dry_run)
+        if result is None:
             print(f"  skip (already imported): {meas.prefix}")
         else:
-            verb = "would move" if args.dry_run else "moved"
+            _, placed = result
+            verb = "would import" if args.dry_run else "imported"
+            total = 1 + len(meas.images)
+            count = f"{placed} file(s)" if placed == total \
+                else f"{placed} of {total} file(s); rest already present"
             print(f"  {verb} {meas.prefix} -> "
-                  f"assets/power/{wiki_basename}/{meas.key} "
-                  f"({1 + len(meas.images)} file(s))")
+                  f"assets/power/{wiki_basename}/{meas.key} ({count})")
             imported.append(meas)
         affected_pages[wiki_basename] = meas.microscope
 
