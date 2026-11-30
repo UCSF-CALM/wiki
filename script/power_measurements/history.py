@@ -24,6 +24,7 @@ beyond Pillow, stays sharp at any zoom, and costs a few KB.
 from __future__ import annotations
 
 import csv
+from datetime import datetime, timedelta
 from pathlib import Path
 
 POWER_SUFFIX = "_Power(W)"
@@ -188,6 +189,60 @@ def _floor_log10(x: float) -> int:
     return int(math.floor(math.log10(x))) if x > 0 else 0
 
 
+_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def _parse_date(s: str) -> datetime:
+    """Parse a point's display date ('YYYY-MM-DD HH:MM')."""
+    return datetime.strptime(s, "%Y-%m-%d %H:%M")
+
+
+def _time_ticks(start: datetime, end: datetime,
+                max_ticks: int = 6) -> list[tuple[datetime, str]]:
+    """Calendar-aligned (datetime, label) ticks within [start, end].
+
+    Picks the finest of day / week / month / quarter / half-year / year steps
+    that yields at most ``max_ticks`` ticks, so the labels never collide.
+    """
+    span_days = (end - start).total_seconds() / 86400
+    # (kind, step) candidates, finest first.
+    for kind, step in (("day", 1), ("day", 2), ("day", 7), ("day", 14),
+                       ("month", 1), ("month", 2), ("month", 3), ("month", 6),
+                       ("year", 1), ("year", 2), ("year", 5), ("year", 10)):
+        approx = {"day": 1, "month": 30.44, "year": 365.25}[kind] * step
+        if span_days / approx <= max_ticks:
+            break
+
+    ticks: list[tuple[datetime, str]] = []
+    if kind == "day":
+        t = datetime(start.year, start.month, start.day)
+        if t < start:
+            t += timedelta(days=1)
+        if step == 7 or step == 14:  # align weeks to Mondays
+            t += timedelta(days=(7 - t.weekday()) % 7)
+        while t <= end:
+            ticks.append((t, f"{_MONTHS[t.month-1]} {t.day}, {t.year}"))
+            t += timedelta(days=step)
+    elif kind == "month":
+        y, m = start.year, start.month
+        if datetime(y, m, 1) < start:
+            y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+        while (m - 1) % step:  # align multi-month steps to Jan/Apr/Jul/...
+            y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+        while datetime(y, m, 1) <= end:
+            ticks.append((datetime(y, m, 1), f"{_MONTHS[m-1]} {y}"))
+            m += step
+            y, m = y + (m - 1) // 12, (m - 1) % 12 + 1
+    else:
+        y = start.year if datetime(start.year, 1, 1) >= start else start.year + 1
+        y += (-y) % step
+        while datetime(y, 1, 1) <= end:
+            ticks.append((datetime(y, 1, 1), str(y)))
+            y += step
+    return ticks
+
+
 def _esc(s: str) -> str:
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
              .replace('"', "&quot;"))
@@ -196,20 +251,21 @@ def _esc(s: str) -> str:
 def render_history_svg(title: str, channels: list[str], points: list[dict]) -> str:
     """Render the historical maximum-power plot as a standalone SVG string.
 
-    Dates sit on the x-axis at equal spacing (measurements are irregular and
-    sparse; even spacing keeps labels readable and comparisons honest). Colours
-    are set via CSS custom properties so the plot follows the page's light or
-    dark theme.
+    The x-axis is true time: the distance between two points is proportional
+    to the time between the measurements. The axis carries calendar ticks
+    (days, weeks, months or years, depending on the span) rather than one
+    label per measurement, since runs can be minutes or months apart and
+    per-point labels would collide. Each measurement gets a short tick mark on
+    the axis, and its exact date and time appear in the marker tooltips.
+    Colours follow the page's light or dark theme.
     """
     W = 820
-    # Generous left/bottom margins: the x labels are rotated date-times, which
-    # would otherwise run off the left edge and under the legend.
     ml, mr, mt = 92, 30, 52
-    # Grow the canvas so the legend always clears the rotated x labels, however
-    # many channels this microscope has.
+    # Grow the canvas so the legend fits however many channels this
+    # microscope has.
     _per_row = max(1, (W - ml - mr) // 190)
     _legend_rows = (len(channels) + _per_row - 1) // _per_row
-    mb = 96 + _legend_rows * 17
+    mb = 52 + _legend_rows * 17
     H = 400 + mb
     pw, ph = W - ml - mr, H - mt - mb
 
@@ -219,10 +275,18 @@ def render_history_svg(title: str, channels: list[str], points: list[dict]) -> s
     ticks = _nice_ticks(lo, hi)
     ymin, ymax = min(ticks[0], lo), max(ticks[-1], hi)
 
+    # Time domain, padded by 4% of the span (at least half a day) on each side
+    # so the first and last points stay clear of the plot edges.
+    times = [_parse_date(p["date"]) for p in points]
+    pad = max((max(times) - min(times)) * 0.04, timedelta(hours=12))
+    t_lo, t_hi = min(times) - pad, max(times) + pad
+    t_span = (t_hi - t_lo).total_seconds()
+
+    def x_at(t: datetime) -> float:
+        return ml + pw * (t - t_lo).total_seconds() / t_span
+
     def x_of(i: int) -> float:
-        if len(points) == 1:
-            return ml + pw / 2
-        return ml + pw * i / (len(points) - 1)
+        return x_at(times[i])
 
     def y_of(v: float) -> float:
         return mt + ph * (1 - (v - ymin) / (ymax - ymin or 1))
@@ -260,36 +324,43 @@ def render_history_svg(title: str, channels: list[str], points: list[dict]) -> s
                f'text-anchor="middle" transform="rotate(-90 18 {mt+ph/2:.0f})">'
                "Power (mW)</text>")
 
-    # X tick labels: date above time, angled to avoid collisions.
-    for i, p in enumerate(points):
-        x = x_of(i)
-        day, _, hm = p["date"].partition(" ")
+    # Calendar gridlines + labels on the time axis.
+    for t, label in _time_ticks(t_lo, t_hi):
+        x = x_at(t)
         out.append(f'<line class="hp-gr" x1="{x:.1f}" y1="{mt}" x2="{x:.1f}" '
                    f'y2="{mt+ph}" stroke-dasharray="3 3"/>')
-        out.append(
-            f'<text class="hp-fg" x="{x:.1f}" y="{mt+ph+16}" font-size="11" '
-            f'text-anchor="end" transform="rotate(-40 {x:.1f} {mt+ph+16})">'
-            f'{_esc(day)} {_esc(hm)}</text>'
-        )
+        out.append(f'<line class="hp-ax" x1="{x:.1f}" y1="{mt+ph}" '
+                   f'x2="{x:.1f}" y2="{mt+ph+5}"/>')
+        out.append(f'<text class="hp-fg" x="{x:.1f}" y="{mt+ph+19}" '
+                   f'font-size="11" text-anchor="middle">{_esc(label)}</text>')
+
+    # A short mark inside the axis at each measurement, so runs that are close
+    # together (and whose markers overlap) can still be told apart.
+    for i, p in enumerate(points):
+        x = x_of(i)
+        out.append(f'<line class="hp-ax" x1="{x:.1f}" y1="{mt+ph-6}" '
+                   f'x2="{x:.1f}" y2="{mt+ph}" stroke-width="1.5">'
+                   f'<title>Measurement {_esc(p["date"])}</title></line>')
 
     # One polyline + markers per channel, skipping gaps.
     for ci, chan in enumerate(channels):
         color = SERIES_COLORS[ci % len(SERIES_COLORS)]
-        pts = [(x_of(i), y_of(p["powers"][chan]))
+        pts = [(x_of(i), y_of(p["powers"][chan]), p)
                for i, p in enumerate(points) if chan in p["powers"]]
         if not pts:
             continue
         if len(pts) > 1:
-            d = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+            d = " ".join(f"{x:.1f},{y:.1f}" for x, y, _ in pts)
             out.append(f'<polyline fill="none" stroke="{color}" '
                        f'stroke-width="2" points="{d}"/>')
-        for x, y in pts:
+        for x, y, p in pts:
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" '
                        f'fill="{color}"><title>{_esc(chan)}: '
-                       f'{_fmt_at(points, chan, x, x_of)}</title></circle>')
+                       f'{p["powers"][chan]:.4g} mW on {_esc(p["date"])}'
+                       '</title></circle>')
 
     # Legend, wrapped across rows so many channels still fit. Anchored to the
-    # bottom of the canvas, below the rotated x labels.
+    # bottom of the canvas, below the x labels.
     per_row = _per_row
     legend_top = H - 8 - (_legend_rows - 1) * 17
     for ci, chan in enumerate(channels):
@@ -306,14 +377,6 @@ def render_history_svg(title: str, channels: list[str], points: list[dict]) -> s
 
     out.append("</svg>")
     return "\n".join(out)
-
-
-def _fmt_at(points, chan, x, x_of) -> str:
-    """Tooltip text for the marker nearest x (used for hover detail)."""
-    for i, p in enumerate(points):
-        if abs(x_of(i) - x) < 0.5 and chan in p["powers"]:
-            return f"{p['powers'][chan]:.4g} mW on {p['date']}"
-    return ""
 
 
 def write_history(power_dir: Path, wiki_basename: str, runs) -> bool:
