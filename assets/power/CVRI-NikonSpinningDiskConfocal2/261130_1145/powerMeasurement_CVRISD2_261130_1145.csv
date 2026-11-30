@@ -1,0 +1,12 @@
+# Power Measurement Data
+# Date: 2026-11-30 11:45:01
+# Microscope: CVRISD2
+# Channel Group: Confocal Channel
+# Message: Objective: 10x0.3, all lasers set to 20mW in Stradus Software
+# Power Meter: ThorlabsPM100
+# Measurements per point: 10
+# Stabilization delay: 1000 ms
+# Measurement delay: 100 ms
+#
+Voltage,405 - DAPI_Power(W),405 - DAPI_StdDev,488 -GFP_Power(W),488 -GFP_StdDev,561 - RFP_Power(W),561 - RFP_StdDev,640 - Cy5_Power(W),640 - Cy5_StdDev
+NaN,0.006493800,0.000174525,0.016906000,0.000416346,0.002637400,0.000196344,0.010613000,0.000172398
