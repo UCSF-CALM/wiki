@@ -111,7 +111,6 @@ Most recent measurement: **2026-11-25 15:56**
 <select class="measurement-picker" data-img-target="combined-plot" data-csv-target="csv-link">
   <option data-img="{{ '/assets/power/Crest-C2/261125_1556/powerMeasurement_Crest_261125_1556_combined.png' | relative_url }}" data-csv="{{ '/assets/power/Crest-C2/261125_1556/powerMeasurement_Crest_261125_1556.csv' | relative_url }}">2026-11-25 15:56</option>
   <option data-img="{{ '/assets/power/Crest-C2/260827_1641/powerMeasurement_Crest_260827_1641_combined.png' | relative_url }}" data-csv="{{ '/assets/power/Crest-C2/260827_1641/powerMeasurement_Crest_260827_1641.csv' | relative_url }}">2026-08-27 16:41</option>
-  <option data-img="{{ '/assets/power/Crest-C2/260827_1634/powerMeasurement_Crest_260827_1634_combined.png' | relative_url }}" data-csv="{{ '/assets/power/Crest-C2/260827_1634/powerMeasurement_Crest_260827_1634.csv' | relative_url }}">2026-08-27 16:34</option>
 </select>
 
 ### Maximum power over time
