@@ -19,53 +19,68 @@
 <line class="hp-ax" x1="92" y1="52" x2="92" y2="400"/>
 <line class="hp-ax" x1="92" y1="400" x2="790" y2="400"/>
 <text class="hp-fg" x="18" y="226" font-size="12" text-anchor="middle" transform="rotate(-90 18 226)">Power (mW)</text>
-<line class="hp-gr" x1="127.4" y1="52" x2="127.4" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="127.4" y1="400" x2="127.4" y2="405"/>
-<text class="hp-fg" x="127.4" y="419" font-size="11" text-anchor="middle">Mar 2026</text>
-<line class="hp-gr" x1="293.7" y1="52" x2="293.7" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="293.7" y1="400" x2="293.7" y2="405"/>
-<text class="hp-fg" x="293.7" y="419" font-size="11" text-anchor="middle">May 2026</text>
-<line class="hp-gr" x1="460.0" y1="52" x2="460.0" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="460.0" y1="400" x2="460.0" y2="405"/>
-<text class="hp-fg" x="460.0" y="419" font-size="11" text-anchor="middle">Jul 2026</text>
-<line class="hp-gr" x1="629.1" y1="52" x2="629.1" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="629.1" y1="400" x2="629.1" y2="405"/>
-<text class="hp-fg" x="629.1" y="419" font-size="11" text-anchor="middle">Sep 2026</text>
+<line class="hp-gr" x1="125.9" y1="52" x2="125.9" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="125.9" y1="400" x2="125.9" y2="405"/>
+<text class="hp-fg" x="125.9" y="419" font-size="11" text-anchor="middle">Mar 2026</text>
+<line class="hp-gr" x1="267.2" y1="52" x2="267.2" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="267.2" y1="400" x2="267.2" y2="405"/>
+<text class="hp-fg" x="267.2" y="419" font-size="11" text-anchor="middle">May 2026</text>
+<line class="hp-gr" x1="408.5" y1="52" x2="408.5" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="408.5" y1="400" x2="408.5" y2="405"/>
+<text class="hp-fg" x="408.5" y="419" font-size="11" text-anchor="middle">Jul 2026</text>
+<line class="hp-gr" x1="552.2" y1="52" x2="552.2" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="552.2" y1="400" x2="552.2" y2="405"/>
+<text class="hp-fg" x="552.2" y="419" font-size="11" text-anchor="middle">Sep 2026</text>
+<line class="hp-gr" x1="693.5" y1="52" x2="693.5" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="693.5" y1="400" x2="693.5" y2="405"/>
+<text class="hp-fg" x="693.5" y="419" font-size="11" text-anchor="middle">Nov 2026</text>
 <line class="hp-ax" x1="117.9" y1="394" x2="117.9" y2="400" stroke-width="1.5"/>
-<line class="hp-ax" x1="557.1" y1="394" x2="557.1" y2="400" stroke-width="1.5"/>
-<line class="hp-ax" x1="559.9" y1="394" x2="559.9" y2="400" stroke-width="1.5"/>
-<line class="hp-ax" x1="728.4" y1="394" x2="728.4" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="491.1" y1="394" x2="491.1" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="493.4" y1="394" x2="493.4" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="636.6" y1="394" x2="636.6" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="666.9" y1="394" x2="666.9" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="733.8" y1="394" x2="733.8" y2="400" stroke-width="1.5"/>
 <line class="hp-ax" x1="764.1" y1="394" x2="764.1" y2="400" stroke-width="1.5"/>
-<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,303.0 557.1,315.4 559.9,308.1 728.4,316.7 764.1,319.9"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,303.0 491.1,315.4 493.4,308.1 636.6,316.7 666.9,319.9 733.8,325.5 764.1,324.2"/>
 <circle cx="117.9" cy="303.0" r="3.5" fill="#1f77b4"/>
-<circle cx="557.1" cy="315.4" r="3.5" fill="#1f77b4"/>
-<circle cx="559.9" cy="308.1" r="3.5" fill="#1f77b4"/>
-<circle cx="728.4" cy="316.7" r="3.5" fill="#1f77b4"/>
-<circle cx="764.1" cy="319.9" r="3.5" fill="#1f77b4"/>
-<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,124.0 557.1,99.6 559.9,75.4 728.4,116.8 764.1,129.4"/>
+<circle cx="491.1" cy="315.4" r="3.5" fill="#1f77b4"/>
+<circle cx="493.4" cy="308.1" r="3.5" fill="#1f77b4"/>
+<circle cx="636.6" cy="316.7" r="3.5" fill="#1f77b4"/>
+<circle cx="666.9" cy="319.9" r="3.5" fill="#1f77b4"/>
+<circle cx="733.8" cy="325.5" r="3.5" fill="#1f77b4"/>
+<circle cx="764.1" cy="324.2" r="3.5" fill="#1f77b4"/>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,124.0 491.1,99.6 493.4,75.4 636.6,116.8 666.9,129.4 733.8,142.4 764.1,142.2"/>
 <circle cx="117.9" cy="124.0" r="3.5" fill="#2ca02c"/>
-<circle cx="557.1" cy="99.6" r="3.5" fill="#2ca02c"/>
-<circle cx="559.9" cy="75.4" r="3.5" fill="#2ca02c"/>
-<circle cx="728.4" cy="116.8" r="3.5" fill="#2ca02c"/>
-<circle cx="764.1" cy="129.4" r="3.5" fill="#2ca02c"/>
-<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,203.0 557.1,171.7 559.9,160.4 728.4,195.0 764.1,206.9"/>
+<circle cx="491.1" cy="99.6" r="3.5" fill="#2ca02c"/>
+<circle cx="493.4" cy="75.4" r="3.5" fill="#2ca02c"/>
+<circle cx="636.6" cy="116.8" r="3.5" fill="#2ca02c"/>
+<circle cx="666.9" cy="129.4" r="3.5" fill="#2ca02c"/>
+<circle cx="733.8" cy="142.4" r="3.5" fill="#2ca02c"/>
+<circle cx="764.1" cy="142.2" r="3.5" fill="#2ca02c"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,203.0 491.1,171.7 493.4,160.4 636.6,195.0 666.9,206.9 733.8,218.9 764.1,214.8"/>
 <circle cx="117.9" cy="203.0" r="3.5" fill="#ff7f0e"/>
-<circle cx="557.1" cy="171.7" r="3.5" fill="#ff7f0e"/>
-<circle cx="559.9" cy="160.4" r="3.5" fill="#ff7f0e"/>
-<circle cx="728.4" cy="195.0" r="3.5" fill="#ff7f0e"/>
-<circle cx="764.1" cy="206.9" r="3.5" fill="#ff7f0e"/>
-<polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,135.3 557.1,85.4 559.9,74.8 728.4,119.3 764.1,134.2"/>
+<circle cx="491.1" cy="171.7" r="3.5" fill="#ff7f0e"/>
+<circle cx="493.4" cy="160.4" r="3.5" fill="#ff7f0e"/>
+<circle cx="636.6" cy="195.0" r="3.5" fill="#ff7f0e"/>
+<circle cx="666.9" cy="206.9" r="3.5" fill="#ff7f0e"/>
+<circle cx="733.8" cy="218.9" r="3.5" fill="#ff7f0e"/>
+<circle cx="764.1" cy="214.8" r="3.5" fill="#ff7f0e"/>
+<polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,135.3 491.1,85.4 493.4,74.8 636.6,119.3 666.9,134.2 733.8,140.1 764.1,135.3"/>
 <circle cx="117.9" cy="135.3" r="3.5" fill="#d62728"/>
-<circle cx="557.1" cy="85.4" r="3.5" fill="#d62728"/>
-<circle cx="559.9" cy="74.8" r="3.5" fill="#d62728"/>
-<circle cx="728.4" cy="119.3" r="3.5" fill="#d62728"/>
-<circle cx="764.1" cy="134.2" r="3.5" fill="#d62728"/>
-<polyline fill="none" stroke="#9467bd" stroke-width="2" points="117.9,349.9 557.1,337.1 559.9,332.8 728.4,347.6 764.1,355.5"/>
+<circle cx="491.1" cy="85.4" r="3.5" fill="#d62728"/>
+<circle cx="493.4" cy="74.8" r="3.5" fill="#d62728"/>
+<circle cx="636.6" cy="119.3" r="3.5" fill="#d62728"/>
+<circle cx="666.9" cy="134.2" r="3.5" fill="#d62728"/>
+<circle cx="733.8" cy="140.1" r="3.5" fill="#d62728"/>
+<circle cx="764.1" cy="135.3" r="3.5" fill="#d62728"/>
+<polyline fill="none" stroke="#9467bd" stroke-width="2" points="117.9,349.9 491.1,337.1 493.4,332.8 636.6,347.6 666.9,355.5 733.8,351.4 764.1,352.8"/>
 <circle cx="117.9" cy="349.9" r="3.5" fill="#9467bd"/>
-<circle cx="557.1" cy="337.1" r="3.5" fill="#9467bd"/>
-<circle cx="559.9" cy="332.8" r="3.5" fill="#9467bd"/>
-<circle cx="728.4" cy="347.6" r="3.5" fill="#9467bd"/>
-<circle cx="764.1" cy="355.5" r="3.5" fill="#9467bd"/>
+<circle cx="491.1" cy="337.1" r="3.5" fill="#9467bd"/>
+<circle cx="493.4" cy="332.8" r="3.5" fill="#9467bd"/>
+<circle cx="636.6" cy="347.6" r="3.5" fill="#9467bd"/>
+<circle cx="666.9" cy="355.5" r="3.5" fill="#9467bd"/>
+<circle cx="733.8" cy="351.4" r="3.5" fill="#9467bd"/>
+<circle cx="764.1" cy="352.8" r="3.5" fill="#9467bd"/>
 <line x1="92" y1="457" x2="108" y2="457" stroke="#1f77b4" stroke-width="2"/>
 <circle cx="100" cy="457" r="3.5" fill="#1f77b4"/>
 <text class="hp-fg" x="114" y="461" font-size="11">405-DAPI</text>
@@ -81,7 +96,7 @@
 <line x1="325" y1="474" x2="341" y2="474" stroke="#9467bd" stroke-width="2"/>
 <circle cx="333" cy="474" r="3.5" fill="#9467bd"/>
 <text class="hp-fg" x="347" y="478" font-size="11">785-NIR</text>
-<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":303.0,"c":"#1f77b4","l":"405-DAPI","p":"1.672 mW at 5 V","d":"2026-02-25 12:12"},{"x":557.1,"y":315.4,"c":"#1f77b4","l":"405-DAPI","p":"1.458 mW at 5 V","d":"2026-08-05 14:51"},{"x":559.9,"y":308.1,"c":"#1f77b4","l":"405-DAPI","p":"1.585 mW at 5 V","d":"2026-08-06 15:05"},{"x":728.4,"y":316.7,"c":"#1f77b4","l":"405-DAPI","p":"1.436 mW at 5 V","d":"2026-10-07 10:30"},{"x":764.1,"y":319.9,"c":"#1f77b4","l":"405-DAPI","p":"1.381 mW at 5 V","d":"2026-10-20 12:55"},{"x":117.9,"y":124.0,"c":"#2ca02c","l":"488-GFP","p":"4.758 mW at 5 V","d":"2026-02-25 12:12"},{"x":557.1,"y":99.6,"c":"#2ca02c","l":"488-GFP","p":"5.179 mW at 5 V","d":"2026-08-05 14:51"},{"x":559.9,"y":75.4,"c":"#2ca02c","l":"488-GFP","p":"5.597 mW at 5 V","d":"2026-08-06 15:05"},{"x":728.4,"y":116.8,"c":"#2ca02c","l":"488-GFP","p":"4.883 mW at 5 V","d":"2026-10-07 10:30"},{"x":764.1,"y":129.4,"c":"#2ca02c","l":"488-GFP","p":"4.665 mW at 5 V","d":"2026-10-20 12:55"},{"x":117.9,"y":203.0,"c":"#ff7f0e","l":"561-RFP","p":"3.397 mW at 5 V","d":"2026-02-25 12:12"},{"x":557.1,"y":171.7,"c":"#ff7f0e","l":"561-RFP","p":"3.936 mW at 5 V","d":"2026-08-05 14:51"},{"x":559.9,"y":160.4,"c":"#ff7f0e","l":"561-RFP","p":"4.131 mW at 5 V","d":"2026-08-06 15:05"},{"x":728.4,"y":195.0,"c":"#ff7f0e","l":"561-RFP","p":"3.534 mW at 5 V","d":"2026-10-07 10:30"},{"x":764.1,"y":206.9,"c":"#ff7f0e","l":"561-RFP","p":"3.33 mW at 5 V","d":"2026-10-20 12:55"},{"x":117.9,"y":135.3,"c":"#d62728","l":"640-Cy5","p":"4.563 mW at 5 V","d":"2026-02-25 12:12"},{"x":557.1,"y":85.4,"c":"#d62728","l":"640-Cy5","p":"5.425 mW at 5 V","d":"2026-08-05 14:51"},{"x":559.9,"y":74.8,"c":"#d62728","l":"640-Cy5","p":"5.607 mW at 5 V","d":"2026-08-06 15:05"},{"x":728.4,"y":119.3,"c":"#d62728","l":"640-Cy5","p":"4.839 mW at 5 V","d":"2026-10-07 10:30"},{"x":764.1,"y":134.2,"c":"#d62728","l":"640-Cy5","p":"4.583 mW at 5 V","d":"2026-10-20 12:55"},{"x":117.9,"y":349.9,"c":"#9467bd","l":"785-NIR","p":"0.8641 mW at 5 V","d":"2026-02-25 12:12"},{"x":557.1,"y":337.1,"c":"#9467bd","l":"785-NIR","p":"1.085 mW at 5 V","d":"2026-08-05 14:51"},{"x":559.9,"y":332.8,"c":"#9467bd","l":"785-NIR","p":"1.159 mW at 5 V","d":"2026-08-06 15:05"},{"x":728.4,"y":347.6,"c":"#9467bd","l":"785-NIR","p":"0.9035 mW at 5 V","d":"2026-10-07 10:30"},{"x":764.1,"y":355.5,"c":"#9467bd","l":"785-NIR","p":"0.768 mW at 5 V","d":"2026-10-20 12:55"}]]]></script>
+<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":303.0,"c":"#1f77b4","l":"405-DAPI","p":"1.672 mW at 5 V","d":"2026-02-25 12:12"},{"x":491.1,"y":315.4,"c":"#1f77b4","l":"405-DAPI","p":"1.458 mW at 5 V","d":"2026-08-05 14:51"},{"x":493.4,"y":308.1,"c":"#1f77b4","l":"405-DAPI","p":"1.585 mW at 5 V","d":"2026-08-06 15:05"},{"x":636.6,"y":316.7,"c":"#1f77b4","l":"405-DAPI","p":"1.436 mW at 5 V","d":"2026-10-07 10:30"},{"x":666.9,"y":319.9,"c":"#1f77b4","l":"405-DAPI","p":"1.381 mW at 5 V","d":"2026-10-20 12:55"},{"x":733.8,"y":325.5,"c":"#1f77b4","l":"405-DAPI","p":"1.284 mW at 5 V","d":"2026-11-18 09:29"},{"x":764.1,"y":324.2,"c":"#1f77b4","l":"405-DAPI","p":"1.307 mW at 5 V","d":"2026-12-01 12:20"},{"x":117.9,"y":124.0,"c":"#2ca02c","l":"488-GFP","p":"4.758 mW at 5 V","d":"2026-02-25 12:12"},{"x":491.1,"y":99.6,"c":"#2ca02c","l":"488-GFP","p":"5.179 mW at 5 V","d":"2026-08-05 14:51"},{"x":493.4,"y":75.4,"c":"#2ca02c","l":"488-GFP","p":"5.597 mW at 5 V","d":"2026-08-06 15:05"},{"x":636.6,"y":116.8,"c":"#2ca02c","l":"488-GFP","p":"4.883 mW at 5 V","d":"2026-10-07 10:30"},{"x":666.9,"y":129.4,"c":"#2ca02c","l":"488-GFP","p":"4.665 mW at 5 V","d":"2026-10-20 12:55"},{"x":733.8,"y":142.4,"c":"#2ca02c","l":"488-GFP","p":"4.442 mW at 5 V","d":"2026-11-18 09:29"},{"x":764.1,"y":142.2,"c":"#2ca02c","l":"488-GFP","p":"4.445 mW at 5 V","d":"2026-12-01 12:20"},{"x":117.9,"y":203.0,"c":"#ff7f0e","l":"561-RFP","p":"3.397 mW at 5 V","d":"2026-02-25 12:12"},{"x":491.1,"y":171.7,"c":"#ff7f0e","l":"561-RFP","p":"3.936 mW at 5 V","d":"2026-08-05 14:51"},{"x":493.4,"y":160.4,"c":"#ff7f0e","l":"561-RFP","p":"4.131 mW at 5 V","d":"2026-08-06 15:05"},{"x":636.6,"y":195.0,"c":"#ff7f0e","l":"561-RFP","p":"3.534 mW at 5 V","d":"2026-10-07 10:30"},{"x":666.9,"y":206.9,"c":"#ff7f0e","l":"561-RFP","p":"3.33 mW at 5 V","d":"2026-10-20 12:55"},{"x":733.8,"y":218.9,"c":"#ff7f0e","l":"561-RFP","p":"3.123 mW at 5 V","d":"2026-11-18 09:29"},{"x":764.1,"y":214.8,"c":"#ff7f0e","l":"561-RFP","p":"3.193 mW at 5 V","d":"2026-12-01 12:20"},{"x":117.9,"y":135.3,"c":"#d62728","l":"640-Cy5","p":"4.563 mW at 5 V","d":"2026-02-25 12:12"},{"x":491.1,"y":85.4,"c":"#d62728","l":"640-Cy5","p":"5.425 mW at 5 V","d":"2026-08-05 14:51"},{"x":493.4,"y":74.8,"c":"#d62728","l":"640-Cy5","p":"5.607 mW at 5 V","d":"2026-08-06 15:05"},{"x":636.6,"y":119.3,"c":"#d62728","l":"640-Cy5","p":"4.839 mW at 5 V","d":"2026-10-07 10:30"},{"x":666.9,"y":134.2,"c":"#d62728","l":"640-Cy5","p":"4.583 mW at 5 V","d":"2026-10-20 12:55"},{"x":733.8,"y":140.1,"c":"#d62728","l":"640-Cy5","p":"4.482 mW at 5 V","d":"2026-11-18 09:29"},{"x":764.1,"y":135.3,"c":"#d62728","l":"640-Cy5","p":"4.563 mW at 5 V","d":"2026-12-01 12:20"},{"x":117.9,"y":349.9,"c":"#9467bd","l":"785-NIR","p":"0.8641 mW at 5 V","d":"2026-02-25 12:12"},{"x":491.1,"y":337.1,"c":"#9467bd","l":"785-NIR","p":"1.085 mW at 5 V","d":"2026-08-05 14:51"},{"x":493.4,"y":332.8,"c":"#9467bd","l":"785-NIR","p":"1.159 mW at 5 V","d":"2026-08-06 15:05"},{"x":636.6,"y":347.6,"c":"#9467bd","l":"785-NIR","p":"0.9035 mW at 5 V","d":"2026-10-07 10:30"},{"x":666.9,"y":355.5,"c":"#9467bd","l":"785-NIR","p":"0.768 mW at 5 V","d":"2026-10-20 12:55"},{"x":733.8,"y":351.4,"c":"#9467bd","l":"785-NIR","p":"0.8381 mW at 5 V","d":"2026-11-18 09:29"},{"x":764.1,"y":352.8,"c":"#9467bd","l":"785-NIR","p":"0.8137 mW at 5 V","d":"2026-12-01 12:20"}]]]></script>
 <rect id="hp-hit" x="72" y="32" width="738" height="388" fill="transparent" pointer-events="all"/>
 <g id="hp-tip" visibility="hidden" pointer-events="none">
 <circle id="hp-ring" r="7" fill="none" stroke-width="2.5"/>
