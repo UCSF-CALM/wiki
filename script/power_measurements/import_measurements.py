@@ -394,12 +394,24 @@ def asset_url(rel: str) -> str:
     return "{{ '/" + rel + "' | relative_url }}"
 
 
+def svg_size(svg_path: Path) -> tuple[int, int] | None:
+    """(width, height) from an SVG's viewBox, or None if unreadable."""
+    try:
+        head = svg_path.read_text(encoding="utf-8")[:500]
+    except OSError:
+        return None
+    m = re.search(r'viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"', head)
+    return (round(float(m.group(1))), round(float(m.group(2)))) if m else None
+
+
 def render_power_block(wiki_basename: str, runs: list[Measurement],
-                       has_history: bool = False) -> str:
+                       has_history: bool = False,
+                       history_size: tuple[int, int] | None = None) -> str:
     """Build the marker-delimited Power Measurements block for a wiki page.
 
     ``has_history`` adds the historical maximum-power plot and its CSV link
-    below the date dropdown; it is False for microscopes with a single run."""
+    below the date dropdown; it is False for microscopes with a single run.
+    ``history_size`` is that plot's (width, height), used for its aspect ratio."""
     latest = runs[0]
     latest_combined = latest.combined_image_name()
     img_id = "combined-plot"
@@ -457,13 +469,22 @@ def render_power_block(wiki_basename: str, runs: list[Measurement],
     if has_history:
         svg_src = asset_url(f"assets/power/{wiki_basename}/{history.HISTORY_SVG}")
         hist_csv = asset_url(f"assets/power/{wiki_basename}/{history.HISTORY_CSV}")
+        alt = f"Historical maximum power per channel — {wiki_basename}"
+        # Embedded as <object>, not <img>: only then does the SVG's tooltip
+        # script run. An <object> does not size itself to its content, hence
+        # the explicit aspect ratio. The <img> inside is the fallback.
+        vw, vh = history_size or (820, 500)
         lines += [
             "### Maximum power over time",
             "",
-            "Power at the highest voltage of each sweep, per channel.",
+            "Power at the highest voltage of each sweep, per channel. "
+            "Hover over (or tap) a point for its values.",
             "",
-            f'<img src="{svg_src}" alt="Historical maximum power per channel — '
-            f'{wiki_basename}" style="max-width:100%;height:auto;" />',
+            f'<object type="image/svg+xml" data="{svg_src}" aria-label="{alt}" '
+            f'style="display:block;width:100%;max-width:{vw}px;'
+            f'aspect-ratio:{vw}/{vh};">',
+            f'<img src="{svg_src}" alt="{alt}" style="max-width:100%;height:auto;" />',
+            "</object>",
             "",
             f'<p><a href="{hist_csv}" download>Download historical data (CSV)</a></p>',
             "",
@@ -711,7 +732,9 @@ def main(argv: list[str] | None = None) -> int:
         # so it stays in step with the data no matter which run was just added.
         has_history = history.write_history(
             power_root / wiki_basename, wiki_basename, runs)
-        block = render_power_block(wiki_basename, runs, has_history)
+        size = svg_size(power_root / wiki_basename / history.HISTORY_SVG) \
+            if has_history else None
+        block = render_power_block(wiki_basename, runs, has_history, size)
         ensure_front_matter(page)
         upsert_power_block(page, block)
         extra = ", + history" if has_history else ""

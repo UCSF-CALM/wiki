@@ -24,6 +24,7 @@ beyond Pillow, stays sharp at any zoom, and costs a few KB.
 from __future__ import annotations
 
 import csv
+import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -339,10 +340,11 @@ def render_history_svg(title: str, channels: list[str], points: list[dict]) -> s
     for i, p in enumerate(points):
         x = x_of(i)
         out.append(f'<line class="hp-ax" x1="{x:.1f}" y1="{mt+ph-6}" '
-                   f'x2="{x:.1f}" y2="{mt+ph}" stroke-width="1.5">'
-                   f'<title>Measurement {_esc(p["date"])}</title></line>')
+                   f'x2="{x:.1f}" y2="{mt+ph}" stroke-width="1.5"/>')
 
-    # One polyline + markers per channel, skipping gaps.
+    # One polyline + markers per channel, skipping gaps. Every marker is also
+    # recorded for the hover tooltip.
+    hover: list[dict] = []
     for ci, chan in enumerate(channels):
         color = SERIES_COLORS[ci % len(SERIES_COLORS)]
         pts = [(x_of(i), y_of(p["powers"][chan]), p)
@@ -355,9 +357,12 @@ def render_history_svg(title: str, channels: list[str], points: list[dict]) -> s
                        f'stroke-width="2" points="{d}"/>')
         for x, y, p in pts:
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" '
-                       f'fill="{color}"><title>{_esc(chan)}: '
-                       f'{p["powers"][chan]:.4g} mW on {_esc(p["date"])}'
-                       '</title></circle>')
+                       f'fill="{color}"/>')
+            volt = "" if p["voltage"] is None else f" at {p['voltage']:g} V"
+            hover.append({"x": round(x, 1), "y": round(y, 1), "c": color,
+                          "l": chan,
+                          "p": f"{p['powers'][chan]:.4g} mW{volt}",
+                          "d": p["date"]})
 
     # Legend, wrapped across rows so many channels still fit. Anchored to the
     # bottom of the canvas, below the x labels.
@@ -375,8 +380,102 @@ def render_history_svg(title: str, channels: list[str], points: list[dict]) -> s
         out.append(f'<text class="hp-fg" x="{lx+22:.0f}" y="{ly:.0f}" '
                    f'font-size="11">{_esc(chan)}</text>')
 
+    out += _hover_layer(hover, ml, mt, pw, ph)
     out.append("</svg>")
     return "\n".join(out)
+
+
+# Tooltip behaviour, embedded in the SVG. Pointer position -> nearest marker
+# (within HOVER_RADIUS plot units) -> ring around it plus a label box showing
+# laser line, power and date. Works for mouse hover and touch taps alike.
+# Scripts only run when the SVG is embedded as a document (<object> or inline),
+# not via <img>; there the plot simply stays static.
+HOVER_RADIUS = 40
+
+_HOVER_JS = """
+(function () {
+  var svg = document.documentElement;
+  var NS = "http://www.w3.org/2000/svg";
+  var data = JSON.parse(document.getElementById("hp-data").textContent);
+  var hit = document.getElementById("hp-hit");
+  var tip = document.getElementById("hp-tip");
+  var ring = document.getElementById("hp-ring");
+  var box = document.getElementById("hp-box");
+  var lines = [0, 1, 2].map(function (i) {
+    return document.getElementById("hp-t" + i);
+  });
+  var W = svg.viewBox.baseVal.width;
+
+  function toSvg(evt) {
+    var pt = svg.createSVGPoint();
+    pt.x = evt.clientX; pt.y = evt.clientY;
+    return pt.matrixTransform(svg.getScreenCTM().inverse());
+  }
+  function hide() { tip.setAttribute("visibility", "hidden"); }
+  function show(evt) {
+    var p = toSvg(evt), best = null, bestD = R * R;
+    for (var i = 0; i < data.length; i++) {
+      var dx = data[i].x - p.x, dy = data[i].y - p.y, d = dx * dx + dy * dy;
+      if (d < bestD) { bestD = d; best = data[i]; }
+    }
+    if (!best) { hide(); return; }
+    ring.setAttribute("cx", best.x); ring.setAttribute("cy", best.y);
+    ring.setAttribute("stroke", best.c);
+    var text = [best.l, best.p, best.d], w = 0;
+    for (var j = 0; j < 3; j++) {
+      lines[j].textContent = text[j];
+    }
+    tip.setAttribute("visibility", "visible");
+    for (j = 0; j < 3; j++) {
+      w = Math.max(w, lines[j].getComputedTextLength());
+    }
+    w += 20;
+    var h = 58;
+    // Place to the upper right of the point; flip if it would leave the plot.
+    var bx = best.x + 12, by = best.y - h - 10;
+    if (bx + w > W - 4) bx = best.x - w - 12;
+    if (by < 4) by = best.y + 12;
+    box.setAttribute("x", bx); box.setAttribute("y", by);
+    box.setAttribute("width", w); box.setAttribute("height", h);
+    box.setAttribute("stroke", best.c);
+    for (j = 0; j < 3; j++) {
+      lines[j].setAttribute("x", bx + 10);
+      lines[j].setAttribute("y", by + 18 + j * 16);
+    }
+  }
+  var R = RADIUS;
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerdown", show);
+  hit.addEventListener("pointerleave", hide);
+})();
+"""
+
+
+def _hover_layer(hover: list[dict], ml: float, mt: float,
+                 pw: float, ph: float) -> list[str]:
+    """SVG elements for the interactive tooltip: marker data, a transparent
+    hit area over the plot (padded so edge points are reachable), the hidden
+    tooltip itself, and the script tying them together."""
+    pad = HOVER_RADIUS / 2
+    # JSON in a <script> is safe from XML parsing only inside CDATA; also guard
+    # against a channel name containing the CDATA terminator.
+    data = json.dumps(hover, separators=(",", ":")).replace("]]>", "]]\\u003e")
+    js = _HOVER_JS.replace("RADIUS", str(HOVER_RADIUS))
+    return [
+        f'<script type="application/json" id="hp-data"><![CDATA[{data}]]></script>',
+        f'<rect id="hp-hit" x="{ml-pad:.0f}" y="{mt-pad:.0f}" '
+        f'width="{pw+2*pad:.0f}" height="{ph+2*pad:.0f}" fill="transparent" '
+        'pointer-events="all"/>',
+        '<g id="hp-tip" visibility="hidden" pointer-events="none">',
+        '<circle id="hp-ring" r="7" fill="none" stroke-width="2.5"/>',
+        '<rect id="hp-box" class="hp-bg" rx="4" stroke-width="1.5" '
+        'fill-opacity="0.95"/>',
+        '<text id="hp-t0" class="hp-fg" font-size="12" font-weight="600"/>',
+        '<text id="hp-t1" class="hp-fg" font-size="12"/>',
+        '<text id="hp-t2" class="hp-fg" font-size="11"/>',
+        "</g>",
+        f"<script><![CDATA[{js}]]></script>",
+    ]
 
 
 def write_history(power_dir: Path, wiki_basename: str, runs) -> bool:

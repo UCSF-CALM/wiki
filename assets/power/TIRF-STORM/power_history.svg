@@ -27,20 +27,20 @@
 <line class="hp-gr" x1="687.6" y1="52" x2="687.6" y2="400" stroke-dasharray="3 3"/>
 <line class="hp-ax" x1="687.6" y1="400" x2="687.6" y2="405"/>
 <text class="hp-fg" x="687.6" y="419" font-size="11" text-anchor="middle">Aug 4, 2026</text>
-<line class="hp-ax" x1="136.1" y1="394" x2="136.1" y2="400" stroke-width="1.5"><title>Measurement 2026-07-28 17:56</title></line>
-<line class="hp-ax" x1="745.9" y1="394" x2="745.9" y2="400" stroke-width="1.5"><title>Measurement 2026-08-04 15:51</title></line>
+<line class="hp-ax" x1="136.1" y1="394" x2="136.1" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="745.9" y1="394" x2="745.9" y2="400" stroke-width="1.5"/>
 <polyline fill="none" stroke="#1f77b4" stroke-width="2" points="136.1,391.3 745.9,392.2"/>
-<circle cx="136.1" cy="391.3" r="3.5" fill="#1f77b4"><title>405-DAPI: 2.2 mW on 2026-07-28 17:56</title></circle>
-<circle cx="745.9" cy="392.2" r="3.5" fill="#1f77b4"><title>405-DAPI: 1.974 mW on 2026-08-04 15:51</title></circle>
+<circle cx="136.1" cy="391.3" r="3.5" fill="#1f77b4"/>
+<circle cx="745.9" cy="392.2" r="3.5" fill="#1f77b4"/>
 <polyline fill="none" stroke="#2ca02c" stroke-width="2" points="136.1,329.6 745.9,329.2"/>
-<circle cx="136.1" cy="329.6" r="3.5" fill="#2ca02c"><title>488: 17.8 mW on 2026-07-28 17:56</title></circle>
-<circle cx="745.9" cy="329.2" r="3.5" fill="#2ca02c"><title>488: 17.9 mW on 2026-08-04 15:51</title></circle>
+<circle cx="136.1" cy="329.6" r="3.5" fill="#2ca02c"/>
+<circle cx="745.9" cy="329.2" r="3.5" fill="#2ca02c"/>
 <polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="136.1,226.2 745.9,165.7"/>
-<circle cx="136.1" cy="226.2" r="3.5" fill="#ff7f0e"><title>561: 43.93 mW on 2026-07-28 17:56</title></circle>
-<circle cx="745.9" cy="165.7" r="3.5" fill="#ff7f0e"><title>561: 59.23 mW on 2026-08-04 15:51</title></circle>
+<circle cx="136.1" cy="226.2" r="3.5" fill="#ff7f0e"/>
+<circle cx="745.9" cy="165.7" r="3.5" fill="#ff7f0e"/>
 <polyline fill="none" stroke="#d62728" stroke-width="2" points="136.1,80.3 745.9,52.0"/>
-<circle cx="136.1" cy="80.3" r="3.5" fill="#d62728"><title>647: 80.82 mW on 2026-07-28 17:56</title></circle>
-<circle cx="745.9" cy="52.0" r="3.5" fill="#d62728"><title>647: 87.99 mW on 2026-08-04 15:51</title></circle>
+<circle cx="136.1" cy="80.3" r="3.5" fill="#d62728"/>
+<circle cx="745.9" cy="52.0" r="3.5" fill="#d62728"/>
 <line x1="92" y1="457" x2="108" y2="457" stroke="#1f77b4" stroke-width="2"/>
 <circle cx="100" cy="457" r="3.5" fill="#1f77b4"/>
 <text class="hp-fg" x="114" y="461" font-size="11">405-DAPI</text>
@@ -53,4 +53,70 @@
 <line x1="92" y1="474" x2="108" y2="474" stroke="#d62728" stroke-width="2"/>
 <circle cx="100" cy="474" r="3.5" fill="#d62728"/>
 <text class="hp-fg" x="114" y="478" font-size="11">647</text>
+<script type="application/json" id="hp-data"><![CDATA[[{"x":136.1,"y":391.3,"c":"#1f77b4","l":"405-DAPI","p":"2.2 mW at 5 V","d":"2026-07-28 17:56"},{"x":745.9,"y":392.2,"c":"#1f77b4","l":"405-DAPI","p":"1.974 mW at 5 V","d":"2026-08-04 15:51"},{"x":136.1,"y":329.6,"c":"#2ca02c","l":"488","p":"17.8 mW at 5 V","d":"2026-07-28 17:56"},{"x":745.9,"y":329.2,"c":"#2ca02c","l":"488","p":"17.9 mW at 5 V","d":"2026-08-04 15:51"},{"x":136.1,"y":226.2,"c":"#ff7f0e","l":"561","p":"43.93 mW at 5 V","d":"2026-07-28 17:56"},{"x":745.9,"y":165.7,"c":"#ff7f0e","l":"561","p":"59.23 mW at 5 V","d":"2026-08-04 15:51"},{"x":136.1,"y":80.3,"c":"#d62728","l":"647","p":"80.82 mW at 5 V","d":"2026-07-28 17:56"},{"x":745.9,"y":52.0,"c":"#d62728","l":"647","p":"87.99 mW at 5 V","d":"2026-08-04 15:51"}]]]></script>
+<rect id="hp-hit" x="72" y="32" width="738" height="388" fill="transparent" pointer-events="all"/>
+<g id="hp-tip" visibility="hidden" pointer-events="none">
+<circle id="hp-ring" r="7" fill="none" stroke-width="2.5"/>
+<rect id="hp-box" class="hp-bg" rx="4" stroke-width="1.5" fill-opacity="0.95"/>
+<text id="hp-t0" class="hp-fg" font-size="12" font-weight="600"/>
+<text id="hp-t1" class="hp-fg" font-size="12"/>
+<text id="hp-t2" class="hp-fg" font-size="11"/>
+</g>
+<script><![CDATA[
+(function () {
+  var svg = document.documentElement;
+  var NS = "http://www.w3.org/2000/svg";
+  var data = JSON.parse(document.getElementById("hp-data").textContent);
+  var hit = document.getElementById("hp-hit");
+  var tip = document.getElementById("hp-tip");
+  var ring = document.getElementById("hp-ring");
+  var box = document.getElementById("hp-box");
+  var lines = [0, 1, 2].map(function (i) {
+    return document.getElementById("hp-t" + i);
+  });
+  var W = svg.viewBox.baseVal.width;
+
+  function toSvg(evt) {
+    var pt = svg.createSVGPoint();
+    pt.x = evt.clientX; pt.y = evt.clientY;
+    return pt.matrixTransform(svg.getScreenCTM().inverse());
+  }
+  function hide() { tip.setAttribute("visibility", "hidden"); }
+  function show(evt) {
+    var p = toSvg(evt), best = null, bestD = R * R;
+    for (var i = 0; i < data.length; i++) {
+      var dx = data[i].x - p.x, dy = data[i].y - p.y, d = dx * dx + dy * dy;
+      if (d < bestD) { bestD = d; best = data[i]; }
+    }
+    if (!best) { hide(); return; }
+    ring.setAttribute("cx", best.x); ring.setAttribute("cy", best.y);
+    ring.setAttribute("stroke", best.c);
+    var text = [best.l, best.p, best.d], w = 0;
+    for (var j = 0; j < 3; j++) {
+      lines[j].textContent = text[j];
+    }
+    tip.setAttribute("visibility", "visible");
+    for (j = 0; j < 3; j++) {
+      w = Math.max(w, lines[j].getComputedTextLength());
+    }
+    w += 20;
+    var h = 58;
+    // Place to the upper right of the point; flip if it would leave the plot.
+    var bx = best.x + 12, by = best.y - h - 10;
+    if (bx + w > W - 4) bx = best.x - w - 12;
+    if (by < 4) by = best.y + 12;
+    box.setAttribute("x", bx); box.setAttribute("y", by);
+    box.setAttribute("width", w); box.setAttribute("height", h);
+    box.setAttribute("stroke", best.c);
+    for (j = 0; j < 3; j++) {
+      lines[j].setAttribute("x", bx + 10);
+      lines[j].setAttribute("y", by + 18 + j * 16);
+    }
+  }
+  var R = 40;
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerdown", show);
+  hit.addEventListener("pointerleave", hide);
+})();
+]]></script>
 </svg>

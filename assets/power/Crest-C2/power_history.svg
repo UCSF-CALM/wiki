@@ -24,29 +24,29 @@
 <line class="hp-gr" x1="587.0" y1="52" x2="587.0" y2="400" stroke-dasharray="3 3"/>
 <line class="hp-ax" x1="587.0" y1="400" x2="587.0" y2="405"/>
 <text class="hp-fg" x="587.0" y="419" font-size="11" text-anchor="middle">Nov 2026</text>
-<line class="hp-ax" x1="117.9" y1="394" x2="117.9" y2="400" stroke-width="1.5"><title>Measurement 2026-08-27 16:41</title></line>
-<line class="hp-ax" x1="764.1" y1="394" x2="764.1" y2="400" stroke-width="1.5"><title>Measurement 2026-11-25 15:56</title></line>
+<line class="hp-ax" x1="117.9" y1="394" x2="117.9" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="764.1" y1="394" x2="764.1" y2="400" stroke-width="1.5"/>
 <polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,212.8 764.1,217.8"/>
-<circle cx="117.9" cy="212.8" r="3.5" fill="#1f77b4"><title>405-DAPI: 10.76 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="217.8" r="3.5" fill="#1f77b4"><title>405-DAPI: 10.47 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="212.8" r="3.5" fill="#1f77b4"/>
+<circle cx="764.1" cy="217.8" r="3.5" fill="#1f77b4"/>
 <polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,150.9 764.1,158.2"/>
-<circle cx="117.9" cy="150.9" r="3.5" fill="#2ca02c"><title>445-CFP: 14.32 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="158.2" r="3.5" fill="#2ca02c"><title>445-CFP: 13.9 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="150.9" r="3.5" fill="#2ca02c"/>
+<circle cx="764.1" cy="158.2" r="3.5" fill="#2ca02c"/>
 <polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,104.4 764.1,116.5"/>
-<circle cx="117.9" cy="104.4" r="3.5" fill="#ff7f0e"><title>477-GFP: 16.99 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="116.5" r="3.5" fill="#ff7f0e"><title>477-GFP: 16.29 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="104.4" r="3.5" fill="#ff7f0e"/>
+<circle cx="764.1" cy="116.5" r="3.5" fill="#ff7f0e"/>
 <polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,87.1 764.1,100.6"/>
-<circle cx="117.9" cy="87.1" r="3.5" fill="#d62728"><title>520-YFP: 17.98 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="100.6" r="3.5" fill="#d62728"><title>520-YFP: 17.21 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="87.1" r="3.5" fill="#d62728"/>
+<circle cx="764.1" cy="100.6" r="3.5" fill="#d62728"/>
 <polyline fill="none" stroke="#9467bd" stroke-width="2" points="117.9,121.4 764.1,140.2"/>
-<circle cx="117.9" cy="121.4" r="3.5" fill="#9467bd"><title>546-RFP: 16.01 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="140.2" r="3.5" fill="#9467bd"><title>546-RFP: 14.93 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="121.4" r="3.5" fill="#9467bd"/>
+<circle cx="764.1" cy="140.2" r="3.5" fill="#9467bd"/>
 <polyline fill="none" stroke="#8c564b" stroke-width="2" points="117.9,148.1 764.1,165.0"/>
-<circle cx="117.9" cy="148.1" r="3.5" fill="#8c564b"><title>638-Cy5: 14.48 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="165.0" r="3.5" fill="#8c564b"><title>638-Cy5: 13.5 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="148.1" r="3.5" fill="#8c564b"/>
+<circle cx="764.1" cy="165.0" r="3.5" fill="#8c564b"/>
 <polyline fill="none" stroke="#17becf" stroke-width="2" points="117.9,150.1 764.1,156.2"/>
-<circle cx="117.9" cy="150.1" r="3.5" fill="#17becf"><title>749-Penta: 14.36 mW on 2026-08-27 16:41</title></circle>
-<circle cx="764.1" cy="156.2" r="3.5" fill="#17becf"><title>749-Penta: 14.01 mW on 2026-11-25 15:56</title></circle>
+<circle cx="117.9" cy="150.1" r="3.5" fill="#17becf"/>
+<circle cx="764.1" cy="156.2" r="3.5" fill="#17becf"/>
 <line x1="92" y1="457" x2="108" y2="457" stroke="#1f77b4" stroke-width="2"/>
 <circle cx="100" cy="457" r="3.5" fill="#1f77b4"/>
 <text class="hp-fg" x="114" y="461" font-size="11">405-DAPI</text>
@@ -68,4 +68,70 @@
 <line x1="92" y1="491" x2="108" y2="491" stroke="#17becf" stroke-width="2"/>
 <circle cx="100" cy="491" r="3.5" fill="#17becf"/>
 <text class="hp-fg" x="114" y="495" font-size="11">749-Penta</text>
+<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":212.8,"c":"#1f77b4","l":"405-DAPI","p":"10.76 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":217.8,"c":"#1f77b4","l":"405-DAPI","p":"10.47 mW at 1000 V","d":"2026-11-25 15:56"},{"x":117.9,"y":150.9,"c":"#2ca02c","l":"445-CFP","p":"14.32 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":158.2,"c":"#2ca02c","l":"445-CFP","p":"13.9 mW at 1000 V","d":"2026-11-25 15:56"},{"x":117.9,"y":104.4,"c":"#ff7f0e","l":"477-GFP","p":"16.99 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":116.5,"c":"#ff7f0e","l":"477-GFP","p":"16.29 mW at 1000 V","d":"2026-11-25 15:56"},{"x":117.9,"y":87.1,"c":"#d62728","l":"520-YFP","p":"17.98 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":100.6,"c":"#d62728","l":"520-YFP","p":"17.21 mW at 1000 V","d":"2026-11-25 15:56"},{"x":117.9,"y":121.4,"c":"#9467bd","l":"546-RFP","p":"16.01 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":140.2,"c":"#9467bd","l":"546-RFP","p":"14.93 mW at 1000 V","d":"2026-11-25 15:56"},{"x":117.9,"y":148.1,"c":"#8c564b","l":"638-Cy5","p":"14.48 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":165.0,"c":"#8c564b","l":"638-Cy5","p":"13.5 mW at 1000 V","d":"2026-11-25 15:56"},{"x":117.9,"y":150.1,"c":"#17becf","l":"749-Penta","p":"14.36 mW at 1000 V","d":"2026-08-27 16:41"},{"x":764.1,"y":156.2,"c":"#17becf","l":"749-Penta","p":"14.01 mW at 1000 V","d":"2026-11-25 15:56"}]]]></script>
+<rect id="hp-hit" x="72" y="32" width="738" height="388" fill="transparent" pointer-events="all"/>
+<g id="hp-tip" visibility="hidden" pointer-events="none">
+<circle id="hp-ring" r="7" fill="none" stroke-width="2.5"/>
+<rect id="hp-box" class="hp-bg" rx="4" stroke-width="1.5" fill-opacity="0.95"/>
+<text id="hp-t0" class="hp-fg" font-size="12" font-weight="600"/>
+<text id="hp-t1" class="hp-fg" font-size="12"/>
+<text id="hp-t2" class="hp-fg" font-size="11"/>
+</g>
+<script><![CDATA[
+(function () {
+  var svg = document.documentElement;
+  var NS = "http://www.w3.org/2000/svg";
+  var data = JSON.parse(document.getElementById("hp-data").textContent);
+  var hit = document.getElementById("hp-hit");
+  var tip = document.getElementById("hp-tip");
+  var ring = document.getElementById("hp-ring");
+  var box = document.getElementById("hp-box");
+  var lines = [0, 1, 2].map(function (i) {
+    return document.getElementById("hp-t" + i);
+  });
+  var W = svg.viewBox.baseVal.width;
+
+  function toSvg(evt) {
+    var pt = svg.createSVGPoint();
+    pt.x = evt.clientX; pt.y = evt.clientY;
+    return pt.matrixTransform(svg.getScreenCTM().inverse());
+  }
+  function hide() { tip.setAttribute("visibility", "hidden"); }
+  function show(evt) {
+    var p = toSvg(evt), best = null, bestD = R * R;
+    for (var i = 0; i < data.length; i++) {
+      var dx = data[i].x - p.x, dy = data[i].y - p.y, d = dx * dx + dy * dy;
+      if (d < bestD) { bestD = d; best = data[i]; }
+    }
+    if (!best) { hide(); return; }
+    ring.setAttribute("cx", best.x); ring.setAttribute("cy", best.y);
+    ring.setAttribute("stroke", best.c);
+    var text = [best.l, best.p, best.d], w = 0;
+    for (var j = 0; j < 3; j++) {
+      lines[j].textContent = text[j];
+    }
+    tip.setAttribute("visibility", "visible");
+    for (j = 0; j < 3; j++) {
+      w = Math.max(w, lines[j].getComputedTextLength());
+    }
+    w += 20;
+    var h = 58;
+    // Place to the upper right of the point; flip if it would leave the plot.
+    var bx = best.x + 12, by = best.y - h - 10;
+    if (bx + w > W - 4) bx = best.x - w - 12;
+    if (by < 4) by = best.y + 12;
+    box.setAttribute("x", bx); box.setAttribute("y", by);
+    box.setAttribute("width", w); box.setAttribute("height", h);
+    box.setAttribute("stroke", best.c);
+    for (j = 0; j < 3; j++) {
+      lines[j].setAttribute("x", bx + 10);
+      lines[j].setAttribute("y", by + 18 + j * 16);
+    }
+  }
+  var R = 40;
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerdown", show);
+  hit.addEventListener("pointerleave", hide);
+})();
+]]></script>
 </svg>

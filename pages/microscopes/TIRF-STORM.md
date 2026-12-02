@@ -139,9 +139,11 @@ Most recent measurement: **2026-08-04 15:51**
 
 ### Maximum power over time
 
-Power at the highest voltage of each sweep, per channel.
+Power at the highest voltage of each sweep, per channel. Hover over (or tap) a point for its values.
 
+<object type="image/svg+xml" data="{{ '/assets/power/TIRF-STORM/power_history.svg' | relative_url }}" aria-label="Historical maximum power per channel — TIRF-STORM" style="display:block;width:100%;max-width:820px;aspect-ratio:820/486;">
 <img src="{{ '/assets/power/TIRF-STORM/power_history.svg' | relative_url }}" alt="Historical maximum power per channel — TIRF-STORM" style="max-width:100%;height:auto;" />
+</object>
 
 <p><a href="{{ '/assets/power/TIRF-STORM/power_history.csv' | relative_url }}" download>Download historical data (CSV)</a></p>
 

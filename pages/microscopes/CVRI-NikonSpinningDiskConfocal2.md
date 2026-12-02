@@ -95,9 +95,11 @@ Most recent measurement: **2026-11-30 11:45**
 
 ### Maximum power over time
 
-Power at the highest voltage of each sweep, per channel.
+Power at the highest voltage of each sweep, per channel. Hover over (or tap) a point for its values.
 
+<object type="image/svg+xml" data="{{ '/assets/power/CVRI-NikonSpinningDiskConfocal2/power_history.svg' | relative_url }}" aria-label="Historical maximum power per channel — CVRI-NikonSpinningDiskConfocal2" style="display:block;width:100%;max-width:820px;aspect-ratio:820/486;">
 <img src="{{ '/assets/power/CVRI-NikonSpinningDiskConfocal2/power_history.svg' | relative_url }}" alt="Historical maximum power per channel — CVRI-NikonSpinningDiskConfocal2" style="max-width:100%;height:auto;" />
+</object>
 
 <p><a href="{{ '/assets/power/CVRI-NikonSpinningDiskConfocal2/power_history.csv' | relative_url }}" download>Download historical data (CSV)</a></p>
 
