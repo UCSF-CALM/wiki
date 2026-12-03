@@ -17,32 +17,48 @@
 <line class="hp-ax" x1="92" y1="52" x2="92" y2="400"/>
 <line class="hp-ax" x1="92" y1="400" x2="790" y2="400"/>
 <text class="hp-fg" x="18" y="226" font-size="12" text-anchor="middle" transform="rotate(-90 18 226)">Power (mW)</text>
-<line class="hp-gr" x1="390.4" y1="52" x2="390.4" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="390.4" y1="400" x2="390.4" y2="405"/>
-<text class="hp-fg" x="390.4" y="419" font-size="11" text-anchor="middle">Jul 27, 2026</text>
-<line class="hp-gr" x1="692.1" y1="52" x2="692.1" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="692.1" y1="400" x2="692.1" y2="405"/>
-<text class="hp-fg" x="692.1" y="419" font-size="11" text-anchor="middle">Aug 3, 2026</text>
+<line class="hp-gr" x1="171.7" y1="52" x2="171.7" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="171.7" y1="400" x2="171.7" y2="405"/>
+<text class="hp-fg" x="171.7" y="419" font-size="11" text-anchor="middle">Aug 2026</text>
+<line class="hp-gr" x1="319.0" y1="52" x2="319.0" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="319.0" y1="400" x2="319.0" y2="405"/>
+<text class="hp-fg" x="319.0" y="419" font-size="11" text-anchor="middle">Sep 2026</text>
+<line class="hp-gr" x1="461.6" y1="52" x2="461.6" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="461.6" y1="400" x2="461.6" y2="405"/>
+<text class="hp-fg" x="461.6" y="419" font-size="11" text-anchor="middle">Oct 2026</text>
+<line class="hp-gr" x1="609.0" y1="52" x2="609.0" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="609.0" y1="400" x2="609.0" y2="405"/>
+<text class="hp-fg" x="609.0" y="419" font-size="11" text-anchor="middle">Nov 2026</text>
+<line class="hp-gr" x1="751.5" y1="52" x2="751.5" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="751.5" y1="400" x2="751.5" y2="405"/>
+<text class="hp-fg" x="751.5" y="419" font-size="11" text-anchor="middle">Dec 2026</text>
 <line class="hp-ax" x1="117.9" y1="394" x2="117.9" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="189.1" y1="394" x2="189.1" y2="400" stroke-width="1.5"/>
 <line class="hp-ax" x1="764.1" y1="394" x2="764.1" y2="400" stroke-width="1.5"/>
-<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,74.6 764.1,67.5"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,74.6 189.1,67.5 764.1,63.3"/>
 <circle cx="117.9" cy="74.6" r="3.5" fill="#1f77b4"/>
-<circle cx="764.1" cy="67.5" r="3.5" fill="#1f77b4"/>
-<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,159.2 764.1,154.3"/>
+<circle cx="189.1" cy="67.5" r="3.5" fill="#1f77b4"/>
+<circle cx="764.1" cy="63.3" r="3.5" fill="#1f77b4"/>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,159.2 189.1,154.3 764.1,154.2"/>
 <circle cx="117.9" cy="159.2" r="3.5" fill="#2ca02c"/>
-<circle cx="764.1" cy="154.3" r="3.5" fill="#2ca02c"/>
-<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,157.1 764.1,153.0"/>
+<circle cx="189.1" cy="154.3" r="3.5" fill="#2ca02c"/>
+<circle cx="764.1" cy="154.2" r="3.5" fill="#2ca02c"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,157.1 189.1,153.0 764.1,150.1"/>
 <circle cx="117.9" cy="157.1" r="3.5" fill="#ff7f0e"/>
-<circle cx="764.1" cy="153.0" r="3.5" fill="#ff7f0e"/>
-<polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,325.6 764.1,324.3"/>
+<circle cx="189.1" cy="153.0" r="3.5" fill="#ff7f0e"/>
+<circle cx="764.1" cy="150.1" r="3.5" fill="#ff7f0e"/>
+<polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,325.6 189.1,324.3 764.1,325.0"/>
 <circle cx="117.9" cy="325.6" r="3.5" fill="#d62728"/>
-<circle cx="764.1" cy="324.3" r="3.5" fill="#d62728"/>
-<polyline fill="none" stroke="#9467bd" stroke-width="2" points="117.9,96.0 764.1,90.1"/>
+<circle cx="189.1" cy="324.3" r="3.5" fill="#d62728"/>
+<circle cx="764.1" cy="325.0" r="3.5" fill="#d62728"/>
+<polyline fill="none" stroke="#9467bd" stroke-width="2" points="117.9,96.0 189.1,90.1 764.1,88.4"/>
 <circle cx="117.9" cy="96.0" r="3.5" fill="#9467bd"/>
-<circle cx="764.1" cy="90.1" r="3.5" fill="#9467bd"/>
-<polyline fill="none" stroke="#8c564b" stroke-width="2" points="117.9,251.0 764.1,248.9"/>
+<circle cx="189.1" cy="90.1" r="3.5" fill="#9467bd"/>
+<circle cx="764.1" cy="88.4" r="3.5" fill="#9467bd"/>
+<polyline fill="none" stroke="#8c564b" stroke-width="2" points="117.9,251.0 189.1,248.9 764.1,249.8"/>
 <circle cx="117.9" cy="251.0" r="3.5" fill="#8c564b"/>
-<circle cx="764.1" cy="248.9" r="3.5" fill="#8c564b"/>
+<circle cx="189.1" cy="248.9" r="3.5" fill="#8c564b"/>
+<circle cx="764.1" cy="249.8" r="3.5" fill="#8c564b"/>
 <line x1="92" y1="457" x2="108" y2="457" stroke="#1f77b4" stroke-width="2"/>
 <circle cx="100" cy="457" r="3.5" fill="#1f77b4"/>
 <text class="hp-fg" x="114" y="461" font-size="11">DAPI Ex 390-20</text>
@@ -61,7 +77,7 @@
 <line x1="557" y1="474" x2="573" y2="474" stroke="#8c564b" stroke-width="2"/>
 <circle cx="565" cy="474" r="3.5" fill="#8c564b"/>
 <text class="hp-fg" x="579" y="478" font-size="11">Cy5 Ex 640-30</text>
-<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":74.6,"c":"#1f77b4","l":"DAPI Ex 390-20","p":"46.75 mW at 100 V","d":"2026-07-20 16:13"},{"x":764.1,"y":67.5,"c":"#1f77b4","l":"DAPI Ex 390-20","p":"47.77 mW at 100 V","d":"2026-08-04 16:09"},{"x":117.9,"y":159.2,"c":"#2ca02c","l":"CFP em458-480","p":"34.6 mW at 100 V","d":"2026-07-20 16:13"},{"x":764.1,"y":154.3,"c":"#2ca02c","l":"CFP em458-480","p":"35.3 mW at 100 V","d":"2026-08-04 16:09"},{"x":117.9,"y":157.1,"c":"#ff7f0e","l":"FITC Ex 470-24","p":"34.9 mW at 100 V","d":"2026-07-20 16:13"},{"x":764.1,"y":153.0,"c":"#ff7f0e","l":"FITC Ex 470-24","p":"35.49 mW at 100 V","d":"2026-08-04 16:09"},{"x":117.9,"y":325.6,"c":"#d62728","l":"YFP Em518-519","p":"10.68 mW at 100 V","d":"2026-07-20 16:13"},{"x":764.1,"y":324.3,"c":"#d62728","l":"YFP Em518-519","p":"10.87 mW at 100 V","d":"2026-08-04 16:09"},{"x":117.9,"y":96.0,"c":"#9467bd","l":"Cy3 Ex 550-15","p":"43.68 mW at 100 V","d":"2026-07-20 16:13"},{"x":764.1,"y":90.1,"c":"#9467bd","l":"Cy3 Ex 550-15","p":"44.53 mW at 100 V","d":"2026-08-04 16:09"},{"x":117.9,"y":251.0,"c":"#8c564b","l":"Cy5 Ex 640-30","p":"21.41 mW at 100 V","d":"2026-07-20 16:13"},{"x":764.1,"y":248.9,"c":"#8c564b","l":"Cy5 Ex 640-30","p":"21.71 mW at 100 V","d":"2026-08-04 16:09"}]]]></script>
+<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":74.6,"c":"#1f77b4","l":"DAPI Ex 390-20","p":"46.75 mW at 100 V","d":"2026-07-20 16:13"},{"x":189.1,"y":67.5,"c":"#1f77b4","l":"DAPI Ex 390-20","p":"47.77 mW at 100 V","d":"2026-08-04 16:09"},{"x":764.1,"y":63.3,"c":"#1f77b4","l":"DAPI Ex 390-20","p":"48.38 mW at 100 V","d":"2026-12-03 15:39"},{"x":117.9,"y":159.2,"c":"#2ca02c","l":"CFP em458-480","p":"34.6 mW at 100 V","d":"2026-07-20 16:13"},{"x":189.1,"y":154.3,"c":"#2ca02c","l":"CFP em458-480","p":"35.3 mW at 100 V","d":"2026-08-04 16:09"},{"x":764.1,"y":154.2,"c":"#2ca02c","l":"CFP em458-480","p":"35.32 mW at 100 V","d":"2026-12-03 15:39"},{"x":117.9,"y":157.1,"c":"#ff7f0e","l":"FITC Ex 470-24","p":"34.9 mW at 100 V","d":"2026-07-20 16:13"},{"x":189.1,"y":153.0,"c":"#ff7f0e","l":"FITC Ex 470-24","p":"35.49 mW at 100 V","d":"2026-08-04 16:09"},{"x":764.1,"y":150.1,"c":"#ff7f0e","l":"FITC Ex 470-24","p":"35.91 mW at 100 V","d":"2026-12-03 15:39"},{"x":117.9,"y":325.6,"c":"#d62728","l":"YFP Em518-519","p":"10.68 mW at 100 V","d":"2026-07-20 16:13"},{"x":189.1,"y":324.3,"c":"#d62728","l":"YFP Em518-519","p":"10.87 mW at 100 V","d":"2026-08-04 16:09"},{"x":764.1,"y":325.0,"c":"#d62728","l":"YFP Em518-519","p":"10.78 mW at 100 V","d":"2026-12-03 15:39"},{"x":117.9,"y":96.0,"c":"#9467bd","l":"Cy3 Ex 550-15","p":"43.68 mW at 100 V","d":"2026-07-20 16:13"},{"x":189.1,"y":90.1,"c":"#9467bd","l":"Cy3 Ex 550-15","p":"44.53 mW at 100 V","d":"2026-08-04 16:09"},{"x":764.1,"y":88.4,"c":"#9467bd","l":"Cy3 Ex 550-15","p":"44.78 mW at 100 V","d":"2026-12-03 15:39"},{"x":117.9,"y":251.0,"c":"#8c564b","l":"Cy5 Ex 640-30","p":"21.41 mW at 100 V","d":"2026-07-20 16:13"},{"x":189.1,"y":248.9,"c":"#8c564b","l":"Cy5 Ex 640-30","p":"21.71 mW at 100 V","d":"2026-08-04 16:09"},{"x":764.1,"y":249.8,"c":"#8c564b","l":"Cy5 Ex 640-30","p":"21.58 mW at 100 V","d":"2026-12-03 15:39"}]]]></script>
 <rect id="hp-hit" x="72" y="32" width="738" height="388" fill="transparent" pointer-events="all"/>
 <g id="hp-tip" visibility="hidden" pointer-events="none">
 <circle id="hp-ring" r="7" fill="none" stroke-width="2.5"/>
