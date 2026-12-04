@@ -6,6 +6,14 @@ author: Delaine Larsen
 
 # TIRF/N-STORM
 
+<iframe 
+  src="https://fpbase.org" 
+  frameborder="0" 
+  style="width: 100%; height: 800px; border: none;" 
+  title="UCSF-NIC-TIRF on FPbase">
+</iframe>
+
+
 ## [FPBASE](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
 
 ## Optics

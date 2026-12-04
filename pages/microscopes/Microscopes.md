@@ -13,7 +13,8 @@ including technical details and information for end users.
 ### Microscopes in Nikon Imaging Center, Genentech Hall S252
 
 - [Spinning Disk Confocal](Spinning-Disk-Confocal.html) (CSU-22)
-- [TIRF/STORM](TIRF-STORM.html)
+- [TIRF/N-STORM](TIRF-STORM.html)
+- [TIRF/Bleach](TIRF-RAP.html)
 - [Time Lapse](Time-Lapse.html) widefield
 - [6D](6D.html) widefield
 - [Crest LFOV Spinning Disk/ C2 Confocal ](Crest-C2.html)
