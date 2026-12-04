@@ -6,7 +6,35 @@ author: Delaine Larsen
 
 # CSU-W1 Spinning Disk/High Speed Widefield
 
-## [FPBASE](https://www.fpbase.org/microscope/rEXNDBCjfs9NtpVz8Z9dfj/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Objectives](#objectives)
+- [Filter Turret (top)](#filter-turret-top)
+- [Filter Turret (bottom)](#filter-turret-bottom)
+- [Emission Wheel (for Widefield)](#emission-wheel-for-widefield)
+- [Emission Wheel (for W1)](#emission-wheel-for-w1)
+- [Dichroics in the W1](#dichroics-in-the-w1)
+- [Lasers](#lasers)
+- [Hardware](#hardware)
+- [Hardware Documentation](#hardware-documentation)
+- [Firmware / Software](#firmware--software)
+- [PC](#pc)
+- [Photobleaching](#photobleaching)
+- [Quickstart Guide](#quickstart-guide)
+- [Power Measurements](#power-measurements)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/rEXNDBCjfs9NtpVz8Z9dfj/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="CSU-W1 Spinning Disk/High Speed Widefield Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Objectives
 

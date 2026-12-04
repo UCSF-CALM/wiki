@@ -6,7 +6,27 @@ author: Delaine Larsen
 
 # OMX-SR
 
-## [FPBASE](https://www.fpbase.org/microscope/zxVNaRzVxTc8heRDnBPXhW/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+- [Notes on usage](#notes-on-usage)
+- [Effect of mounting media on sample](#effect-of-mounting-media-on-sample)
+- [Oil Effect on beads](#oil-effect-on-beads)
+- [Documentation](#documentation)
+- [Getting your Data off the OMX!](#getting-your-data-off-the-omx)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/zxVNaRzVxTc8heRDnBPXhW/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="OMX-SR Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Optics
 ### Objectives

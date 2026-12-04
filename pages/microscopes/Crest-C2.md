@@ -6,7 +6,23 @@ author: Delaine Larsen
 
 # Crest LFOV Spinning Disk/ C2 Confocal
 
-## [FPBASE](https://www.fpbase.org/microscope/wjb38Xtv2hhnGmvemaiBC8/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+- [Power Measurements](#power-measurements)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/wjb38Xtv2hhnGmvemaiBC8/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="Crest LFOV Spinning Disk/ C2 Confocal Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Optics
 ### Objectives

@@ -6,7 +6,23 @@ author: Delaine Larsen
 
 # CVRI Nikon Spinning Disk Confocal # 1
 
-## [FPBASE](https://www.fpbase.org/microscope/K6fHR5wykr55kxU99i3fhY/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+- [Power Measurements](#power-measurements)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/K6fHR5wykr55kxU99i3fhY/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="CVRI Nikon Spinning Disk Confocal # 1 Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Optics
 ### Objectives

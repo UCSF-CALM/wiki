@@ -7,6 +7,18 @@ author: Stuurman, Nico
 # C-Trap Optical Tweezers
 
 
+**Contents**
+
+- [About](#about)
+- [Objectives](#objectives)
+- [Condenser](#condenser)
+- [Lasers](#lasers)
+- [Traps](#traps)
+- [Micro Fluidics](#micro-fluidics)
+- [Data Analysis](#data-analysis)
+- [Manuals](#manuals)
+- [Troubleshooting Tips](#troubleshooting-tips)
+
 ## About
 The C-Trap is an easy to use optical trap made by
 [ Lumicks](https://lumicks.com/our-products/).  Our current configuration has Microfluidics with two

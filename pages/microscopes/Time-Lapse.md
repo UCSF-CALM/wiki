@@ -6,7 +6,22 @@ author: Delaine Larsen
 
 # Time Lapse
 
-## [FPBASE](https://www.fpbase.org/microscope/59qDrKnqj9e3XtDmPfdj8n/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/59qDrKnqj9e3XtDmPfdj8n/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="Time Lapse Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Optics
 ### Objectives

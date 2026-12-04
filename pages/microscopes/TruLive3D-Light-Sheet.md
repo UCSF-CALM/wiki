@@ -7,6 +7,11 @@ date: Jun 13, 2025
 
 # TruLive3D Light Sheet
 
+**Contents**
+
+- [Optics](#optics)
+- [Documentation](#documentation)
+
 ## Optics
 ### Objectives
 

@@ -7,7 +7,23 @@ date: Sep 26, 2025
 
 # Snouty High NA Single Objective Light Sheet 
 
-## [FP BASE](https://www.fpbase.org/microscope/pcAG4jYfcCEAYB7ituy9oD/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+- [Power Measurements](#power-measurements)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/pcAG4jYfcCEAYB7ituy9oD/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="Snouty High NA Single Objective Light Sheet Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 #### Microscope Built By Tanner Fadero
 

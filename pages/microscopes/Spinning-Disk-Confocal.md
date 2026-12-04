@@ -6,7 +6,23 @@ author: Delaine Larsen
 
 # Spinning Disk Confocal
 
-## [FPBASE](https://www.fpbase.org/microscope/GW5sq88yjC7PPrtDRKvQnE/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+- [Power Measurements](#power-measurements)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/GW5sq88yjC7PPrtDRKvQnE/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="Spinning Disk Confocal Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Optics
 ### Objectives

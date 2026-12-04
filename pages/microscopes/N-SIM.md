@@ -6,9 +6,25 @@ author: Delaine Larsen
 
 # N-SIM (Decomissioned)
 
-## [FPBASE](https://www.fpbase.org/microscope/hJD5p9fdaUiHptTL9EEoha/)
-
 ### <span style="color:red">**The N-SIM is no longer Operational! This page is being left up for historical information.**</span>
+
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/hJD5p9fdaUiHptTL9EEoha/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="N-SIM Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
+
 
 ## Optics
 ### Objectives

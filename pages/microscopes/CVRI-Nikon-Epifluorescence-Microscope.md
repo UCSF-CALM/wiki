@@ -8,7 +8,22 @@ author: Delaine Larsen
 ### <span style="color:red">**This microscope is no longer Operational! This page is being left up for historical information.**</span>
 **This microscope has been decommissioned.**
 
-## [FPBASE](https://www.fpbase.org/microscope/QH6gEQqaM6fdq7SymCsoaH/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Optics](#optics)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/QH6gEQqaM6fdq7SymCsoaH/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="CVRI Nikon Epifluorescence Microscope Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Optics
 ### Objectives

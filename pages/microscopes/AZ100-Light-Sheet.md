@@ -7,7 +7,27 @@ author: Delaine Larsen
 # AZ100 Light Sheet
 ## This microscope is being retired. After Many years of Service the AZ100 no longer wishes to behave.
 
-## [FPBASE](https://www.fpbase.org/microscope/BhUAWRtzpPVdaAscUvsyG5/)
+**Contents**
+
+- [FPbase](#fpbase)
+- [Notes on Usage](#notes-on-usage)
+- [Az100 Cuvets](#az100-cuvets)
+- [Documentation](#documentation)
+- [Kurt's Blog - Building the Microscope](#kurts-blog---building-the-microscope)
+- [Image Processing- Destriping Plugin](#image-processing--destriping-plugin)
+- [Optics](#optics)
+
+## FPbase
+
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
+
+<iframe
+  src="https://www.fpbase.org/embedscope/BhUAWRtzpPVdaAscUvsyG5/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="AZ100 Light Sheet Fluorescence Spectra Viewer (FPbase)"
+  loading="lazy">
+</iframe>
+
 
 ## Notes on Usage
 
