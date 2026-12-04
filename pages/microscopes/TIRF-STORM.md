@@ -6,6 +6,8 @@ author: Delaine Larsen
 
 # TIRF/N-STORM
 
+Also see [TIRF/FRAP](TIRF-RAP.html) for power measurements of the bleach lasers.
+
 **Contents**
 
 - [FPbase](#fpbase)
@@ -135,6 +137,7 @@ Use the interactive viewer below to check fluorophore compatibility with this mi
 ## Information For Imaging
 
  [STORM resources](../sample-preparation/STORM-sample-preparation-and-imaging.html)
+
  [Lab Rigger TIRF Teaching materials](http://labrigger.com/blog/2011/11/12/tirf-teaching-materials/)
 
 
