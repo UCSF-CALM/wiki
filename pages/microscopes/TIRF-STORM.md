@@ -14,9 +14,15 @@ author: Delaine Larsen
 
 ## FPBase
 
-[![UCSF-NIC-TIRF Spectra Preview](https://fpbase.org)](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
+Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
 
-[Launch Interactive UCSF-NIC-TIRF Microscope on FPbase ↗](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
+<iframe
+  src="https://fpbase.org"
+  style="width: 100%; height: 900px; border: none;"
+  title="UCSF-NIC-TIRF Fluorescence Spectra Viewer"
+  loading="lazy">
+</iframe>
+
 
 
 [FPBASE](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
