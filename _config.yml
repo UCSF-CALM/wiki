@@ -33,6 +33,8 @@ navigation:
         link: ./pages/microscopes/Spinning-Disk-Confocal.html
       - name: TIRF/N-STORM
         link: ./pages/microscopes/TIRF-STORM.html
+      - name: TIRF/FRAP
+        link: ./pages/microscopes/TIRF-RAP.html
       - name: Time Lapse
         link: ./pages/microscopes/Time-Lapse.html
       - name: 6D
