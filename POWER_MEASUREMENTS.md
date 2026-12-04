@@ -40,6 +40,17 @@ Needs Python 3.9+ and Pillow (`pip install pillow`). The tool is idempotent:
 a run already under `assets/power/` is skipped, and every mapped page's block is
 regenerated from what's on disk, so re-running is always safe.
 
+## How-it-was-measured notes
+
+To describe how power is measured on a microscope (objective, power meter,
+sensor, TIRF angle, ...), write the note in Markdown at
+`_includes/power-method/<WikiBasename>.md`. The importer never writes that
+file; when it exists, the generated section includes it right below the
+`## Power Measurements` heading. Editing the note needs no re-run: Jekyll picks
+up the change on the next build. Only adding a note for a microscope that had
+none needs one importer run, so the include line is added to its page (an empty
+`--source` directory is fine for that).
+
 ## Historical maximum power
 
 Any microscope with **two or more** measurements also gets a trend plot and a
