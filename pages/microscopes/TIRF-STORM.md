@@ -17,12 +17,11 @@ author: Delaine Larsen
 Use the interactive viewer below to check fluorophore compatibility with this microscope's laser lines and filter sets.
 
 <iframe
-  src="https://fpbase.org"
-  style="width: 100%; height: 900px; border: none;"
-  title="UCSF-NIC-TIRF Fluorescence Spectra Viewer"
+  src="https://www.fpbase.org/embedscope/JFEfwYnD6RpAZyTgh2PNkj/"
+  style="width: 100%; height: 1200px; border: none;"
+  title="TIRF/N-STORM Fluorescence Spectra Viewer (FPbase)"
   loading="lazy">
 </iframe>
-
 
 
 [FPBASE](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
