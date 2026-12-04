@@ -12,15 +12,14 @@ author: Delaine Larsen
 - [Optics](#optics)
 - [Power Measurements](#power-measurements)
 
-<iframe 
-  src="https://fpbase.org" 
-  frameborder="0" 
-  style="width: 100%; height: 800px; border: none;" 
-  title="UCSF-NIC-TIRF on FPbase">
-</iframe>
+## FPBase
+
+[![UCSF-NIC-TIRF Spectra Preview](https://fpbase.org)](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
+
+[Launch Interactive UCSF-NIC-TIRF Microscope on FPbase ↗](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
 
 
-## [FPBASE](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
+[FPBASE](https://www.fpbase.org/microscope/JFEfwYnD6RpAZyTgh2PNkj/)
 
 ## Optics
 ### Objectives
