@@ -4,46 +4,55 @@
 <text class="hp-fg" x="410" y="26" text-anchor="middle" font-size="16" font-weight="600">Maximum power over time — Snouty (at 5 V)</text>
 <line class="hp-gr" x1="92" y1="400.0" x2="790" y2="400.0" stroke-dasharray="3 3"/>
 <text class="hp-fg" x="83" y="404.0" text-anchor="end" font-size="11">0</text>
-<line class="hp-gr" x1="92" y1="318.7" x2="790" y2="318.7" stroke-dasharray="3 3"/>
-<text class="hp-fg" x="83" y="322.7" text-anchor="end" font-size="11">1</text>
-<line class="hp-gr" x1="92" y1="237.4" x2="790" y2="237.4" stroke-dasharray="3 3"/>
-<text class="hp-fg" x="83" y="241.4" text-anchor="end" font-size="11">2</text>
-<line class="hp-gr" x1="92" y1="156.0" x2="790" y2="156.0" stroke-dasharray="3 3"/>
-<text class="hp-fg" x="83" y="160.0" text-anchor="end" font-size="11">3</text>
-<line class="hp-gr" x1="92" y1="74.7" x2="790" y2="74.7" stroke-dasharray="3 3"/>
-<text class="hp-fg" x="83" y="78.7" text-anchor="end" font-size="11">4</text>
+<line class="hp-gr" x1="92" y1="342.0" x2="790" y2="342.0" stroke-dasharray="3 3"/>
+<text class="hp-fg" x="83" y="346.0" text-anchor="end" font-size="11">2.5</text>
+<line class="hp-gr" x1="92" y1="284.0" x2="790" y2="284.0" stroke-dasharray="3 3"/>
+<text class="hp-fg" x="83" y="288.0" text-anchor="end" font-size="11">5</text>
+<line class="hp-gr" x1="92" y1="226.0" x2="790" y2="226.0" stroke-dasharray="3 3"/>
+<text class="hp-fg" x="83" y="230.0" text-anchor="end" font-size="11">7.5</text>
+<line class="hp-gr" x1="92" y1="168.0" x2="790" y2="168.0" stroke-dasharray="3 3"/>
+<text class="hp-fg" x="83" y="172.0" text-anchor="end" font-size="11">10</text>
+<line class="hp-gr" x1="92" y1="110.0" x2="790" y2="110.0" stroke-dasharray="3 3"/>
+<text class="hp-fg" x="83" y="114.0" text-anchor="end" font-size="11">12.5</text>
+<line class="hp-gr" x1="92" y1="52.0" x2="790" y2="52.0" stroke-dasharray="3 3"/>
+<text class="hp-fg" x="83" y="56.0" text-anchor="end" font-size="11">15</text>
 <line class="hp-ax" x1="92" y1="52" x2="92" y2="400"/>
 <line class="hp-ax" x1="92" y1="400" x2="790" y2="400"/>
 <text class="hp-fg" x="18" y="226" font-size="12" text-anchor="middle" transform="rotate(-90 18 226)">Power (mW)</text>
 <line class="hp-gr" x1="98.9" y1="52" x2="98.9" y2="400" stroke-dasharray="3 3"/>
 <line class="hp-ax" x1="98.9" y1="400" x2="98.9" y2="405"/>
 <text class="hp-fg" x="98.9" y="419" font-size="11" text-anchor="middle">Aug 2026</text>
-<line class="hp-gr" x1="264.4" y1="52" x2="264.4" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="264.4" y1="400" x2="264.4" y2="405"/>
-<text class="hp-fg" x="264.4" y="419" font-size="11" text-anchor="middle">Sep 2026</text>
-<line class="hp-gr" x1="424.6" y1="52" x2="424.6" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="424.6" y1="400" x2="424.6" y2="405"/>
-<text class="hp-fg" x="424.6" y="419" font-size="11" text-anchor="middle">Oct 2026</text>
-<line class="hp-gr" x1="590.1" y1="52" x2="590.1" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="590.1" y1="400" x2="590.1" y2="405"/>
-<text class="hp-fg" x="590.1" y="419" font-size="11" text-anchor="middle">Nov 2026</text>
-<line class="hp-gr" x1="750.2" y1="52" x2="750.2" y2="400" stroke-dasharray="3 3"/>
-<line class="hp-ax" x1="750.2" y1="400" x2="750.2" y2="405"/>
-<text class="hp-fg" x="750.2" y="419" font-size="11" text-anchor="middle">Dec 2026</text>
+<line class="hp-gr" x1="264.3" y1="52" x2="264.3" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="264.3" y1="400" x2="264.3" y2="405"/>
+<text class="hp-fg" x="264.3" y="419" font-size="11" text-anchor="middle">Sep 2026</text>
+<line class="hp-gr" x1="424.3" y1="52" x2="424.3" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="424.3" y1="400" x2="424.3" y2="405"/>
+<text class="hp-fg" x="424.3" y="419" font-size="11" text-anchor="middle">Oct 2026</text>
+<line class="hp-gr" x1="589.6" y1="52" x2="589.6" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="589.6" y1="400" x2="589.6" y2="405"/>
+<text class="hp-fg" x="589.6" y="419" font-size="11" text-anchor="middle">Nov 2026</text>
+<line class="hp-gr" x1="749.7" y1="52" x2="749.7" y2="400" stroke-dasharray="3 3"/>
+<line class="hp-ax" x1="749.7" y1="400" x2="749.7" y2="405"/>
+<text class="hp-fg" x="749.7" y="419" font-size="11" text-anchor="middle">Dec 2026</text>
 <line class="hp-ax" x1="117.9" y1="394" x2="117.9" y2="400" stroke-width="1.5"/>
+<line class="hp-ax" x1="763.5" y1="394" x2="763.5" y2="400" stroke-width="1.5"/>
 <line class="hp-ax" x1="764.1" y1="394" x2="764.1" y2="400" stroke-width="1.5"/>
-<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,321.0 764.1,374.0"/>
-<circle cx="117.9" cy="321.0" r="3.5" fill="#1f77b4"/>
-<circle cx="764.1" cy="374.0" r="3.5" fill="#1f77b4"/>
-<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,52.0 764.1,231.4"/>
-<circle cx="117.9" cy="52.0" r="3.5" fill="#2ca02c"/>
-<circle cx="764.1" cy="231.4" r="3.5" fill="#2ca02c"/>
-<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,344.9 764.1,369.8"/>
-<circle cx="117.9" cy="344.9" r="3.5" fill="#ff7f0e"/>
-<circle cx="764.1" cy="369.8" r="3.5" fill="#ff7f0e"/>
-<polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,79.9 764.1,256.1"/>
-<circle cx="117.9" cy="79.9" r="3.5" fill="#d62728"/>
-<circle cx="764.1" cy="256.1" r="3.5" fill="#d62728"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="117.9,377.5 763.5,392.6 764.1,368.0"/>
+<circle cx="117.9" cy="377.5" r="3.5" fill="#1f77b4"/>
+<circle cx="763.5" cy="392.6" r="3.5" fill="#1f77b4"/>
+<circle cx="764.1" cy="368.0" r="3.5" fill="#1f77b4"/>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="117.9,300.7 763.5,351.9 764.1,136.0"/>
+<circle cx="117.9" cy="300.7" r="3.5" fill="#2ca02c"/>
+<circle cx="763.5" cy="351.9" r="3.5" fill="#2ca02c"/>
+<circle cx="764.1" cy="136.0" r="3.5" fill="#2ca02c"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="117.9,384.3 763.5,391.4 764.1,294.2"/>
+<circle cx="117.9" cy="384.3" r="3.5" fill="#ff7f0e"/>
+<circle cx="763.5" cy="391.4" r="3.5" fill="#ff7f0e"/>
+<circle cx="764.1" cy="294.2" r="3.5" fill="#ff7f0e"/>
+<polyline fill="none" stroke="#d62728" stroke-width="2" points="117.9,308.7 763.5,359.0 764.1,71.3"/>
+<circle cx="117.9" cy="308.7" r="3.5" fill="#d62728"/>
+<circle cx="763.5" cy="359.0" r="3.5" fill="#d62728"/>
+<circle cx="764.1" cy="71.3" r="3.5" fill="#d62728"/>
 <line x1="92" y1="457" x2="108" y2="457" stroke="#1f77b4" stroke-width="2"/>
 <circle cx="100" cy="457" r="3.5" fill="#1f77b4"/>
 <text class="hp-fg" x="114" y="461" font-size="11">Quad pass (405 nm)</text>
@@ -56,7 +65,7 @@
 <line x1="92" y1="474" x2="108" y2="474" stroke="#d62728" stroke-width="2"/>
 <circle cx="100" cy="474" r="3.5" fill="#d62728"/>
 <text class="hp-fg" x="114" y="478" font-size="11">Quad pass (638 nm)</text>
-<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":321.0,"c":"#1f77b4","l":"Quad pass (405 nm)","p":"0.9719 mW at 5 V","d":"2026-08-04 13:14"},{"x":764.1,"y":374.0,"c":"#1f77b4","l":"Quad pass (405 nm)","p":"0.3195 mW at 5 V","d":"2026-12-03 14:30"},{"x":117.9,"y":52.0,"c":"#2ca02c","l":"Quad pass (488 nm)","p":"4.279 mW at 5 V","d":"2026-08-04 13:14"},{"x":764.1,"y":231.4,"c":"#2ca02c","l":"Quad pass (488 nm)","p":"2.073 mW at 5 V","d":"2026-12-03 14:30"},{"x":117.9,"y":344.9,"c":"#ff7f0e","l":"Quad pass (561 nm)","p":"0.6774 mW at 5 V","d":"2026-08-04 13:14"},{"x":764.1,"y":369.8,"c":"#ff7f0e","l":"Quad pass (561 nm)","p":"0.3719 mW at 5 V","d":"2026-12-03 14:30"},{"x":117.9,"y":79.9,"c":"#d62728","l":"Quad pass (638 nm)","p":"3.936 mW at 5 V","d":"2026-08-04 13:14"},{"x":764.1,"y":256.1,"c":"#d62728","l":"Quad pass (638 nm)","p":"1.769 mW at 5 V","d":"2026-12-03 14:30"}]]]></script>
+<script type="application/json" id="hp-data"><![CDATA[[{"x":117.9,"y":377.5,"c":"#1f77b4","l":"Quad pass (405 nm)","p":"0.9719 mW at 5 V","d":"2026-08-04 13:14"},{"x":763.5,"y":392.6,"c":"#1f77b4","l":"Quad pass (405 nm)","p":"0.3195 mW at 5 V","d":"2026-12-03 14:30"},{"x":764.1,"y":368.0,"c":"#1f77b4","l":"Quad pass (405 nm)","p":"1.378 mW at 5 V","d":"2026-12-03 17:13"},{"x":117.9,"y":300.7,"c":"#2ca02c","l":"Quad pass (488 nm)","p":"4.279 mW at 5 V","d":"2026-08-04 13:14"},{"x":763.5,"y":351.9,"c":"#2ca02c","l":"Quad pass (488 nm)","p":"2.073 mW at 5 V","d":"2026-12-03 14:30"},{"x":764.1,"y":136.0,"c":"#2ca02c","l":"Quad pass (488 nm)","p":"11.38 mW at 5 V","d":"2026-12-03 17:13"},{"x":117.9,"y":384.3,"c":"#ff7f0e","l":"Quad pass (561 nm)","p":"0.6774 mW at 5 V","d":"2026-08-04 13:14"},{"x":763.5,"y":391.4,"c":"#ff7f0e","l":"Quad pass (561 nm)","p":"0.3719 mW at 5 V","d":"2026-12-03 14:30"},{"x":764.1,"y":294.2,"c":"#ff7f0e","l":"Quad pass (561 nm)","p":"4.559 mW at 5 V","d":"2026-12-03 17:13"},{"x":117.9,"y":308.7,"c":"#d62728","l":"Quad pass (638 nm)","p":"3.936 mW at 5 V","d":"2026-08-04 13:14"},{"x":763.5,"y":359.0,"c":"#d62728","l":"Quad pass (638 nm)","p":"1.769 mW at 5 V","d":"2026-12-03 14:30"},{"x":764.1,"y":71.3,"c":"#d62728","l":"Quad pass (638 nm)","p":"14.17 mW at 5 V","d":"2026-12-03 17:13"}]]]></script>
 <rect id="hp-hit" x="72" y="32" width="738" height="388" fill="transparent" pointer-events="all"/>
 <g id="hp-tip" visibility="hidden" pointer-events="none">
 <circle id="hp-ring" r="7" fill="none" stroke-width="2.5"/>
